@@ -1,6 +1,6 @@
 ---
 title: Decap Turbo — Terms of Service
-description: "Last updated: 2026-09-14."
+description: "Last updated: 2026-12-07."
 ---
 
 ## 1. Who you're contracting with
@@ -35,23 +35,26 @@ Paid plans are billed monthly. Payments are processed by [Paddle.com](https://ww
 
 ## 7. Plans, limits and fair use
 
-### 7.1 Site and seat limits
+### 7.1 Plan limits
 
-Every organization has a plan, and every plan has a hard limit on how many **sites** it may hold and how many **seats** it may fill. A seat is a named person: accepted memberships and pending invitations both count against the seat limit.
+Every organization has a plan, and every plan has hard limits: how many **sites** it may hold, how many **seats** it may fill and, on some plans, how many **CMS saves** it may make and how much **content and media** it may save through the Service each calendar month. A seat is a named person: accepted memberships and pending invitations both count against the seat limit.
 
-| Plan | Sites | Seats |
-|---|---|---|
-| **Free** | 1 | 1 (the organization's owner) |
-| **Pro** | 1, plus one for each extra-site add-on you buy | 5, plus one for each extra-seat add-on you buy |
-| **Enterprise** | Fair use, per your agreement with us | Fair use, per your agreement with us |
+| Plan | Sites | Seats | CMS saves a month | Content and media a month |
+|---|---|---|---|---|
+| **Free** | 1 | 1 (the organization's owner) | 100 | 5 GB |
+| **Starter** | 2 | 1 (the organization's owner) | 500 | 20 GB |
+| **Pro** | 3, plus one for each extra-site add-on you buy | 5, plus one for each extra-seat add-on you buy | No limit; fair use | 50 GB |
+| **Agency**, and plans agreed with us individually | Per your agreement with us | Per your agreement with us | No limit; fair use | Per your agreement with us |
 
-These limits are enforced by the Service: at the limit, creating another site or inviting another person is refused until you raise the plan, buy the matching add-on, or free up a slot. They are not billed as overage — you are never charged for going over, because you cannot go over.
+A **CMS save** is one commit the Service makes to your repository for an editor: saving or publishing an entry counts as one, together with any media uploaded with it. **Content and media** is the size of the files in those saves. Both are counted per **monthly period**. On a paid plan, or during a trial, a period is your billing period, so a new one starts on each renewal date and when you subscribe. On Free, a new one starts each month on the day of the month the organization started on Free: the day it was created, or the day it moved to Free from another plan.
 
-Enterprise organizations are not metered against a published number. They are subject to a high internal ceiling that exists only as a backstop against bots and runaway automation, not as a quota a real customer would encounter.
+These limits are enforced by the Service. At a site or seat limit, creating another site or inviting another person is refused until you move to a plan with more, buy the matching add-on, or free up a slot. At a monthly limit, the save that reaches it goes through, and further saves through the Service are refused until the count starts again or the organization moves to a plan with a higher limit. Reading, previewing and everything else keep working, nothing already saved is affected, and your repository stays yours to commit to directly. We email the organization's owners at 75%, 90% and 97% of a monthly limit, and when saves pause. None of these limits is billed as overage — you are never charged for going over, because you cannot go over.
+
+Organizations on Agency, or on a plan agreed with us individually, have the limits written into that agreement. Where it sets none, they are subject to a high internal ceiling that exists only as a backstop against bots and runaway automation, not as a quota a real customer would encounter.
 
 ### 7.2 Fair use
 
-Plans aren't metered — your invoice doesn't change based on request volume or storage. Beyond the site and seat limits above, each plan is subject to fair use: normal editorial use of the Service, at the scale implied by your plan's limits, is never a problem.
+Your invoice never depends on usage: it doesn't change with request volume, storage or the number of saves. Beyond the limits in section 7.1, each plan is subject to fair use: normal editorial use of the Service, at the scale implied by your plan's limits, is never a problem.
 
 Traffic patterns clearly outside normal editorial use — for example sustained automated scraping, bot traffic against the Git hosting API proxy, or request rates no human editorial team could produce — may trigger a **manual review** rather than an automatic charge. We'll contact you before taking any action on your account. We may suspend an organization whose traffic threatens the Service or other customers; section 12 governs suspension.
 
@@ -59,7 +62,15 @@ Traffic patterns clearly outside normal editorial use — for example sustained 
 
 **The current ceilings are published in [our documentation](/docs/turbo-billing/#daily-request-ceilings), not here.** That is deliberate — keeping the numbers in the docs means we can raise one without amending your contract. It has to cut both ways to be fair, so: **we will give notice before lowering a ceiling**, on the same footing as any other materially adverse change to these terms (section 15).
 
+**One Free or Starter organization per Git account.** Each Git account an organization connects — a GitHub account or organization the Decap Turbo GitHub App is installed on, or the GitLab account that authorized the connection — can back one organization on Free or Starter. Another organization connecting the same Git account must be on Pro or above. We check this when an organization connects to Git, so organizations that already shared a Git account on 7 December 2026 keep their connections.
+
 Creating Free organizations at scale in order to multiply free sites or seats is outside fair use, and we may consolidate or suspend such organizations after contacting you.
+
+### 7.3 Free Legacy
+
+Every organization that was on the Free plan on 7 December 2026 moved to **Free Legacy** on that date. Free Legacy keeps the conditions Free had then, with no end date: one site, one seat, deploy notifications, and no monthly limit on CMS saves or on content and media beyond fair use (section 7.2).
+
+Free Legacy belongs to the organization, not to a person, and it can't be chosen. For the rule in section 7.2, a Free Legacy organization is the one Free or Starter organization its Git account backs. An organization that leaves Free Legacy, by subscribing to a paid plan or by starting a Pro trial, moves to the Free plan in section 7.1, not back to Free Legacy, if it later stops paying or its trial ends without a subscription.
 
 ## 8. The Pro trial
 
@@ -77,17 +88,9 @@ A trial runs for **14 days** from the day you turn it on.
 
 ### 8.4 What the trial includes
 
-A trialing organization gets Pro, more generously than paid Pro:
+A trialing organization gets exactly Pro: **3 sites, 5 seats, custom roles**, and Pro's monthly limits (section 7.1). Extra-site and extra-seat add-ons are bought, so they come with a subscription rather than with a trial. **Priority support is not included in a trial.** It is a response-time commitment backed by people rather than a feature, so switching it on needs a payment method on file, and it bills from your first invoice.
 
-| | While trialing | Paid Pro |
-|---|---|---|
-| Sites | **5** | 1, plus extra-site add-ons |
-| Seats | **25** | 5, plus extra-seat add-ons |
-| Add-ons | **Advanced roles** included, at no cost | Bought individually |
-
-Advanced roles is switched on for the duration, and an owner can turn it off and on again freely for as long as the trial runs. **Priority support is not included in a trial.** It is a response-time commitment backed by people rather than a feature, so switching it on needs a payment method on file, and it bills from your first invoice. The trial is deliberately roomier than paid Pro on sites and seats so that a real multi-site, multi-editor setup can be evaluated properly.
-
-Add-ons included with a trial are included *for the trial*. If you subscribe, you get what you buy: the paid plan's allowance plus whatever add-ons you choose. Custom roles you configured during the trial remain stored, but you will need the advanced-roles add-on to keep editing them.
+If you subscribe to Pro, you keep everything the trial had. Custom roles you configured during the trial remain stored on any plan, but editing them needs Pro.
 
 ### 8.5 What happens when it ends
 
@@ -105,13 +108,13 @@ At the end of the grace period, the organization **drops to the Free plan**:
 
 ### 8.6 Coming back
 
-Subscribing to Pro (or being moved to Enterprise) restores access **as far as the new plan reaches**, oldest first:
+Subscribing to a paid plan (or moving to Agency) restores access **as far as the new plan reaches**, oldest first:
 
-- **Sites** are unlocked up to the plan's site limit — one on paid Pro, plus one for each extra-site add-on. An organization that ran five sites on trial and subscribes to plain Pro gets one back, not five; the rest stay read-only until you buy the slots. Which one is live is then yours to change from the site's settings.
+- **Sites** are unlocked up to the plan's site limit — two on Starter, three on Pro plus one for each extra-site add-on. An organization that ran three sites on trial and subscribes to Starter gets two back, not three; the rest stay read-only until the plan has room for them. Which ones are live is then yours to change from the sites' settings.
 - **Memberships** are unlocked up to the plan's seat limit, oldest membership first, and the rest stay locked until you buy the seats.
 - **Revoked invitations stay revoked.** We don't quietly re-open an invitation to someone you may since have decided against — and it would spend a seat the moment it was accepted. Send it again.
 
-This is a restoration of access, not a restoration of the trial's allowance. If you need all of it back, the add-ons are what buy it.
+This is a restoration of access, not a restoration of the trial's allowance. If you need all of it back, Pro and its add-ons are what buy it.
 
 ## 9. Acceptable use
 
@@ -129,9 +132,9 @@ We (PM, poslovni mediji d.o.o.) own and retain all right, title, and interest in
 
 ## 11. Service level
 
-We aim to keep the Service available and reliable, but on the Free and Pro plans we don't commit to a specific level of availability, and we don't guarantee uninterrupted or error-free performance. The Service may be unavailable from time to time for maintenance, upgrades, or issues outside our reasonable control.
+We aim to keep the Service available and reliable, but on every plan other than Agency we don't commit to a specific level of availability, and we don't guarantee uninterrupted or error-free performance. The Service may be unavailable from time to time for maintenance, upgrades, or issues outside our reasonable control.
 
-Any availability commitment we make to an Enterprise customer is the one written into that customer's own agreement with us. Where such an agreement exists, it prevails over this section for that customer. Absent a signed commitment, no specific uptime figure is promised by these terms or by anything on our website.
+Any availability commitment we make to an Agency customer, or a customer on a plan agreed with us individually, is the one written into that customer's own agreement with us. Where such an agreement exists, it prevails over this section for that customer. Absent a signed commitment, no specific uptime figure is promised by these terms or by anything on our website.
 
 ## 12. Termination, suspension and dormant organizations
 

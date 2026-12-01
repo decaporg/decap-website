@@ -28,7 +28,7 @@ Each site member gets a role on that site:
 
 Restrictions are [enforced server-side](../turbo-how-it-works/#permissions-are-enforced-server-side), not just hidden in the UI.
 
-Creating and editing custom roles requires the **advanced roles** add-on ([plans](/turbo/#plans)). Without it every member is on Full access. Deleting a custom role puts anyone holding it back on Full access.
+Creating and editing custom roles needs **Pro** or above ([plans](/turbo/#plans)), where they're included. Without it every member is on Full access. Deleting a custom role puts anyone holding it back on Full access.
 
 ## Inviting people
 

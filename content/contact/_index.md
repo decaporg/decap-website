@@ -21,8 +21,8 @@ form:
         label: "Decap Turbo: Technical issue / bug report"
       - value: account
         label: "Decap Turbo: Account & access"
-      - value: enterprise
-        label: "Decap Turbo: Enterprise inquiry"
+      - value: agency
+        label: "Decap Turbo: Agency plan"
   message:
     label: Message
     placeholder: How can we help?

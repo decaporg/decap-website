@@ -1,6 +1,6 @@
 ---
 title: Decap Turbo — Privacy Policy
-description: "Last updated: 2026-11-19."
+description: "Last updated: 2026-12-07."
 ---
 
 ## 1. Who we are
@@ -30,7 +30,8 @@ Where we are a processor we still have direct obligations of our own — securit
 | Record of accepting the Terms | When you accepted which version of our Terms, whether you signed up by email, Google or GitHub, and which wording of the sign-up notice you were shown | Being able to show what was agreed, and when, if it is ever disputed | Legitimate interest (establishing and defending our contract with you) |
 | Organization & role data | Org/site metadata, membership and role assignments | Running multi-user orgs and access control | Performance of a contract |
 | Billing profile | Billing email, company name, VAT ID | Invoicing and tax compliance | Performance of a contract and legal obligation |
-| Git hosting credentials | GitHub/GitLab access tokens (proxied, not shown to other users) | Operating the Git hosting API request proxy | Performance of a contract |
+| Git hosting credentials | GitHub/GitLab access tokens (proxied, not shown to other users); for a GitLab connection, the numeric id of the GitLab account that authorized it | Operating the Git hosting API request proxy, and applying the one Free or Starter organization per Git account rule (Terms, section 7.2) | Performance of a contract |
+| Monthly usage counts | For each organization and monthly usage period, how many CMS saves it made and how much content and media they contained. Counts only: not who saved, and not what | Applying the plan's monthly limits, showing the usage meter, and emailing owners as a limit nears (Terms, section 7.1) | Performance of a contract |
 | Site content and configuration | Entries you save through the CMS, cached repository content, site variables you choose to store with us | Providing the content store and site variable storage | Performance of a contract (as processor for the organization — see section 2) |
 | Support communications | Messages sent via our contact form or by email, including replies to emails from us | Responding to inquiries and support requests | Legitimate interest (providing support) |
 | Security/technical logs | IP address, request logs, device/browser identifiers, records of failed and errored requests | Fraud prevention, abuse detection, and keeping the Service secure | Legitimate interest (security) and legal obligation, where applicable |
@@ -115,6 +116,7 @@ We keep personal data only as long as we have a reason to, and the reason differ
 | Data | How long we keep it |
 |---|---|
 | Account data | Until you delete your account, which you can do yourself from your profile at any time — deletion is **immediate and permanent**. |
+| Monthly usage counts | For as long as the organization exists, deleted with it. |
 | Organization and site data | For as long as the organization exists. An owner can delete an organization from its settings, which immediately and permanently removes it, its sites, their content, variables and memberships. Otherwise it is deleted under the dormancy rule below. |
 | Site content and cached repository content | For as long as the organization holds the site. Deleted with the organization, or when the site is removed from it. Your Git repository is unaffected — see below. |
 | Organization activity records and product-usage data | **180 days**, then deleted automatically. |

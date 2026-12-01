@@ -1,7 +1,7 @@
 ---
 title: Know when your change is actually live
 product: turbo
-plan: free
+plan: starter
 personas:
   - editor
   - team

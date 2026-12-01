@@ -6,13 +6,13 @@
 plans:
   - id: free
     label: All plans
+  - id: starter
+    label: Starter and above
+    tooltip: On Starter, Pro and Agency
   - id: pro
     label: Pro and above
-  - id: pro-addon
-    label: Pro add-on
-    tooltip: Available as an add-on on Pro, included on Enterprise
-  - id: enterprise
-    label: Enterprise
+  - id: agency
+    label: Agency
 
 stages:
   - id: beta

@@ -1,15 +1,15 @@
 ---
 title: Decap Turbo — Refund Policy
-description: "Last updated: 2026-09-14."
+description: "Last updated: 2026-12-07."
 ---
 
-## 1. Free plan
+## 1. Free plans
 
-The Free plan has no payment associated with it, so there's nothing to refund.
+Free plans have no payment associated with them, so there's nothing to refund.
 
 ## 2. Paid plans and add-ons
 
-Pro and Enterprise plans, along with any add-ons, are billed via [Paddle.com](https://www.paddle.com), our reseller and merchant of record for all purchases. Paddle handles billing, taxes, and refunds for every transaction.
+Starter, Pro and Agency plans, along with any add-ons, are billed via [Paddle.com](https://www.paddle.com), our reseller and merchant of record for all purchases. Paddle handles billing, taxes, and refunds for every transaction.
 
 ## 3. Refund policy
 
@@ -29,11 +29,13 @@ Request a refund directly through [Paddle.net](https://paddle.net) or by contact
 
 ## 5. Downgrades, add-on changes and cancellations
 
-**Cancelling, or moving from Pro down to Free**, takes effect at the **end of your current billing period**. You keep Pro until then; there is no mid-cycle proration and no partial refund of the period you already paid for, because you keep the service for all of it. Any refund of the current period is a matter for Paddle's Refund Policy above. You can undo a scheduled cancellation from your billing page any time before the period ends.
+**Cancelling a paid plan**, which moves the organization to Free, takes effect at the **end of your current billing period**. You keep the paid plan until then; there is no mid-cycle proration and no partial refund of the period you already paid for, because you keep the service for all of it. Any refund of the current period is a matter for Paddle's Refund Policy above. You can undo a scheduled cancellation from your billing page any time before the period ends.
 
 There is one exception to that, and it is not this section's to give: if you are leaving because **we** changed the terms in a way that is materially adverse to you, section 15 of the [Terms of Service](/turbo/terms/#15-changes-to-these-terms) says you will not be charged for a period you did not want, and the unused remainder is refunded. The rule above is about a cancellation you chose while the deal stayed the same.
 
-**Changing an add-on quantity** — adding or removing an extra site, extra seat, advanced roles, or priority support — works differently: it takes effect **immediately** and is **prorated immediately**. Adding one mid-cycle charges you only for the part of the period that remains. Removing one credits you for the part you no longer use, applied by Paddle against your account. Your billing page previews the exact amount before you confirm it, and the amount previewed is the amount charged.
+**Upgrading from Starter to Pro** takes effect **immediately** and is **prorated immediately**: you are charged the difference for the part of the period that remains, and your billing page shows that amount before you confirm it.
+
+**Changing an add-on quantity** — adding or removing an extra site, extra seat or priority support — works the same way: it takes effect **immediately** and is **prorated immediately**. Adding one mid-cycle charges you only for the part of the period that remains. Removing one credits you for the part you no longer use, applied by Paddle against your account. Your billing page previews the exact amount before you confirm it, and the amount previewed is the amount charged.
 
 **While a trial is running, there is nothing to prorate against.** A trial is not on a billing cycle, so an add-on changed during one takes effect immediately and costs nothing at the time; it is then billed in full on your first invoice after the trial ends. The paragraph above describes a subscription that has already started billing.
 
@@ -43,7 +45,7 @@ That is deliberate, and it is what makes deletion an act rather than a request. 
 
 The trade-off is that deleting mid-period can leave you having paid for time you no longer get. **If that leaves a meaningful unused amount, we will refund it pro rata through Paddle.** Today, asking is what starts it: [contact us](/contact/?topic=billing) and we will arrange it. If we later make it automatic, the entitlement is exactly the same one — you would simply stop having to ask. We don't set a threshold for "meaningful"; ask, and we will look at it.
 
-So the short version: **plan downgrades are not prorated, add-on changes are, and deleting an organization ends the subscription on the spot.** A plan downgrade keeps what you paid for until the period ends; an add-on change adjusts the bill immediately; a deletion stops the billing immediately and leaves the unused remainder to be refunded on request.
+So the short version: **cancelling is not prorated, upgrades and add-on changes are, and deleting an organization ends the subscription on the spot.** Cancelling keeps what you paid for until the period ends; an upgrade or add-on change adjusts the bill immediately; a deletion stops the billing immediately and leaves the unused remainder to be refunded on request.
 
 ## 6. Contact
 

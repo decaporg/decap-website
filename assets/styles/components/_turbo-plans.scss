@@ -48,8 +48,12 @@
     gap: var(--space-fixed-3);
 
     @include breakpoint-up(sm) {
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(2, 1fr);
       gap: var(--space-fluid-5-7) var(--space-fluid-4-5);
+    }
+
+    @include breakpoint-up(lg) {
+      grid-template-columns: repeat(4, 1fr);
     }
   }
 

@@ -1,7 +1,7 @@
 ---
 title: Custom per-collection roles
 product: turbo
-plan: pro-addon
+plan: pro
 personas:
   - team
   - agency

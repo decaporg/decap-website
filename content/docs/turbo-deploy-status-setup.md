@@ -4,7 +4,7 @@ group: Turbo
 weight: 48
 ---
 
-For hosts that don't report deploys to GitHub. See [Deploy status](../turbo-deploy-status/) for whether yours does.
+For hosts that don't report deploys to GitHub. See [Deploy status](../turbo-deploy-status/) for whether yours does, and for which plans include it.
 
 ## Netlify
 

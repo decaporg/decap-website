@@ -4,7 +4,9 @@ group: Turbo
 weight: 45
 ---
 
-GitHub repositories only, on the `turbo-github` backend.
+GitHub repositories only, on the `turbo-github` backend. Included on Starter, Pro and Agency.
+
+On Free, deploys are not recorded, and the CMS shows no deploy status. Recording starts when the organization moves to a paid plan, so the **Deploys** tab fills from then on.
 
 Saving tells an editor their change was committed, not that the site has rebuilt. Deploy status closes that gap: when a deploy containing their change succeeds, the CMS tells them.
 

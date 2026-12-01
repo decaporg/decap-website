@@ -41,12 +41,12 @@ features:
       description: See who changed what, in which collection, and when — visible to your organization's owners.
 plans:
   title: Choose your plan
-  description: "Decap CMS is and will remain free and open source. Decap Turbo is an optional upgrade for teams that need more features. Signing up puts you on the Free plan, no credit card required. When you're ready, you can try Pro free for 14 days, no credit card required."
+  description: "Decap CMS is and will remain free and open source. Decap Turbo is an optional upgrade for teams that need more features. Signing up puts you on the Free plan, and you can try Pro free for 14 days, no credit card required."
   items:
     - id: free
       icon: check-circle
       name: Free
-      description: Try the real product before paying anything
+      description: Try the real product on a real site
       price_label: "€0"
       includes: 1 site + 1 seat
       subtext: Free forever
@@ -57,40 +57,60 @@ plans:
         - Faster CMS
         - Git host request shielding
         - Activity log
-        - Deploy notifications
+        - 100 CMS saves and 5 GB a month
         - Community support
-    - id: pro
-      icon: rocket
-      name: Pro
-      featured: true
-      description: For growing teams
-      price: "€19"
-      price_monthly: "€19"
-      includes: 1 site + 5 seats
-      additional_seat_price: "€6"
-      additional_project_price: "€10"
-      subtext: 14-day free trial
+    - id: starter
+      icon: check-circle
+      name: Starter
+      description: For one person running their own sites
+      price: "€6.90"
+      price_monthly: "€6.90"
+      includes: 2 sites + 1 seat
+      subtext: Billed monthly
       cta_text: Sign up
       cta_href: 'https://turbo.decapcms.org/signup'
       features:
         - Everything in Free
+        - Deploy notifications
+        - 500 CMS saves and 20 GB a month
+        - Priority support add-on
+    - id: pro
+      icon: rocket
+      name: Pro
+      featured: true
+      description: For small teams and freelancers with clients
+      price: "€24"
+      price_monthly: "€24"
+      includes: 3 sites + 5 seats
+      additional_seat_price: "€6"
+      additional_project_price: "€10"
+      subtext: Try Pro free for 14 days
+      cta_text: Sign up
+      cta_href: 'https://turbo.decapcms.org/signup'
+      features:
+        - Everything in Starter
+        - Unlimited CMS saves, 50 GB a month
+        - Custom roles
         - Site variables and secrets
         - S3-compatible media library
-        - Custom roles & priority support add-ons
-    - id: enterprise
+        - Email support
+    - id: agency
       icon: business
-      name: Enterprise
-      description: For large teams and agencies
-      price_label: Custom
-      includes: Unlimited sites & seats
+      name: Agency
+      description: For agencies building sites for clients
+      price: "€129"
+      price_monthly: "€129"
+      includes: From 20 sites + 30 seats across client organizations
+      subtext: "Need invoicing, an SLA or your own database? Ask about Agency options."
       cta_text: Talk to us
-      cta_href: '/contact/?topic=enterprise'
+      cta_href: '/contact/?topic=agency'
       features:
         - Everything in Pro
-        - Unlimited usage
-        - Custom/granular roles included
-        - Dedicated support & SLA
-billing_note: "All prices are in EUR, billed monthly, tax included. There's no yearly self-serve option — Free and Pro are both month-to-month. Payments are processed by [Paddle.com](https://www.paddle.com), our reseller and merchant of record. See our [Terms of Service](/turbo/terms/), [Privacy Policy](/turbo/privacy/), and [Refund Policy](/turbo/refunds/)."
+        - Client organizations billed together
+        - 250 GB a month
+        - Pay by invoice
+        - SLA and a dedicated database on request
+billing_note: "All prices are in EUR, billed monthly, tax included. There's no yearly self-serve option — every plan is month-to-month. Payments are processed by [Paddle.com](https://www.paddle.com), our reseller and merchant of record; Agency can also be invoiced directly. See our [Terms of Service](/turbo/terms/), [Privacy Policy](/turbo/privacy/), and [Refund Policy](/turbo/refunds/)."
 faq:
   title: Frequently asked questions
   items:
@@ -99,20 +119,26 @@ faq:
     - q: Does Turbo replace Decap CMS?
       a: "No — Turbo runs alongside Decap CMS, it doesn't fork or replace it. You still get the same open-source editing experience; Turbo just removes the operational burden of hosting the supporting infrastructure."
     - q: Is the Free plan actually free, or is it a trial?
-      a: "It's free, not a trial. Self-hosted Decap CMS is free because it's open source — you bring your own Git backend and auth, and run the infrastructure yourself. The Decap Turbo Free plan is free because we run the managed infrastructure for you, capped to one site and one seat. Neither one is a trial of the other, and paying for Decap Turbo never means paying for Decap CMS itself."
-    - q: Is Decap Turbo really free right now?
-      a: "Free, yes — but it's worth being precise about what. Signing up puts your organization on the **Free** plan: 1 site, 1 seat, no credit card, and it stays free indefinitely. Separately, an organization owner can **opt in** to a 14-day Pro trial from the organization's Billing page, which unlocks every Pro feature except priority support, again with no card, capped at **5 sites and 25 users**. Those caps are the trial's own — they are not Enterprise's fair-use \"unlimited\". Nothing is switched on for you: skip the opt-in and you simply stay on Free."
+      a: "It's free, not a trial. Self-hosted Decap CMS is free because it's open source — you bring your own Git backend and auth, and run the infrastructure yourself. The Decap Turbo Free plan is free because we run the managed infrastructure for you, capped to one site, one seat and 100 CMS saves a month. Neither one is a trial of the other, and paying for Decap Turbo never means paying for Decap CMS itself."
+    - q: What counts as a CMS save, and what happens at the limit?
+      a: "Saving or publishing an entry is one save, together with any media uploaded with it, and the size of those files counts toward the monthly data limit. Owners get an email at 75%, 90% and 97%, and the dashboard shows a meter. The save that reaches the limit goes through; after that, saving pauses until the next monthly period or until you upgrade. A period starts on your billing date, and on Free on the day of the month you signed up. Reading and previewing keep working, nothing already saved is affected, and nothing is ever charged for going over."
+    - q: Why only one Free or Starter organization per GitHub account?
+      a: "Free and Starter are for one person's own sites. Each GitHub account or organization the Turbo app is installed on, or each GitLab account, can back one Free or Starter organization. A second organization on the same Git account needs Pro, which is built for working with others: more sites, five seats and custom roles."
+    - q: How does the Pro trial work?
+      a: "An organization owner can start a 14-day Pro trial from the organization's Billing page. The trial is exactly Pro: 3 sites, 5 seats, custom roles, and every Pro feature except priority support. Nothing is switched on for you: skip it and you simply stay on Free. It's one trial per person, on their first organization."
     - q: What happens when the Pro trial ends?
-      a: "If you haven't added a payment method by then, you keep a week's grace at full Pro access — we email owners before the trial ends and again during the grace week. After that the organization moves to Free: one site stays editable, every other site becomes read-only, members other than the owner lose access, and pending invitations are revoked. **Nothing is deleted.** Adding a payment method unlocks it all again, oldest sites first, as far as your plan's limits reach. See [Billing and plans](/docs/turbo-billing/) for the detail."
+      a: "If you haven't added a payment method by then, you keep a week's grace at full Pro access — we email owners before the trial ends and again during the grace week. After that the organization moves to Free: one site stays editable, every other site becomes read-only, members other than the owner lose access, and pending invitations are revoked. **Nothing is deleted.** Subscribing unlocks it all again, oldest sites first, as far as your plan's limits reach. See [Billing and plans](/docs/turbo-billing/) for the detail."
     - q: How does billing work?
-      a: "Plans are billed monthly with no long-term commitment. Payments are processed by Paddle.com, our reseller and merchant of record."
+      a: "Plans are billed monthly with no long-term commitment. Payments are processed by Paddle.com, our reseller and merchant of record. Moving from Starter to Pro takes effect straight away, and you pay the difference for the rest of the month."
     - q: Can I add more sites or seats without upgrading plans?
-      a: "Yes, on Pro you can add extra sites and seats beyond what's included for a per-unit monthly fee. Enterprise includes fair-use \"unlimited\" sites and seats."
+      a: "On Pro, yes: extra sites are €10 and extra seats €6 a month each. Starter has no add-on sites or seats; Pro is the next step. Agency starts at 20 sites and 30 seats across your client organizations."
+    - q: I signed up before 7 December 2026. Does anything change for me?
+      a: "No. Your organization keeps the plan it had, with the same conditions. [What changed, and why](/blog/decap-turbo-new-plans/)."
     - q: Is custom feature development included in Decap Turbo plans?
       a: "No. Turbo plans cover the managed platform itself — hosted auth, Git host request shielding, the database-backed content store, roles, and site variables. They don't include bespoke development work on your site or on Decap CMS."
 cta_section:
   title: Ready to get started?
-  description: Sign up free — 1 site, 1 seat, no credit card. Try Pro free for 14 days, capped at 5 sites and 25 users.
+  description: Sign up free — 1 site, 1 seat. Try Pro free for 14 days.
   buttons:
     primary:
       text: Sign up
@@ -125,59 +151,82 @@ cta_section:
       href: '/docs/turbo-overview/'
 comparison:
   title: Compare plans
-  description: "Pro starts at €19/month and grows by the unit — every add-on is included at no extra cost on Enterprise."
+  description: "Pro is €24 a month and grows by the unit. Agency starts at €129 for 20 sites and 30 seats across your client organizations."
   columns:
     - name: Free
       price: "€0"
       period: "/ month"
-    - name: Pro
-      price: "€19"
+    - name: Starter
+      price: "€6.90"
       period: "/ month"
-    - name: Enterprise
-      price: Custom
+    - name: Pro
+      price: "€24"
+      period: "/ month"
+    - name: Agency
+      price: "€129"
+      period: "/ month"
   sections:
     - title: Core
       rows:
         - feature: Sites included
-          values: ["1", "1", "Unlimited (fair use)"]
+          values: ["1", "2", "3", "20"]
         - feature: Extra sites
-          values: [false, "€10/site/mo", "Included"]
+          values: [false, false, "€10/site/mo", "€10/site/mo"]
         - feature: Seats included
-          values: ["1", "5", "Unlimited (fair use)"]
+          values: ["1", "1", "5", "30"]
         - feature: Extra seats
-          values: [false, "€6/seat/mo", "Included"]
+          values: [false, false, "€6/seat/mo", "€6/seat/mo"]
+        - feature: CMS saves a month
+          values: ["100", "500", "Unlimited", "Unlimited"]
+          tooltip: "Saving or publishing an entry is one save, with any media uploaded alongside it. Counts start again each month on your billing date, or on Free on the day of the month you signed up."
+        - feature: Content and media a month
+          values: ["5 GB", "20 GB", "50 GB", "250 GB"]
+          tooltip: "The size of the files saved through the CMS that month. Turbo stores no media itself; files go to your repository or your own bucket."
         - feature: Hosted auth & user management
-          values: [true, true, true]
+          values: [true, true, true, true]
         - feature: Git host rate-limit shielding
-          values: [true, true, true]
+          values: [true, true, true, true]
         - feature: Database-backed content store
-          values: [true, true, true]
+          values: [true, true, true, true]
         - feature: Media/asset proxy (S3-compatible, incl. Bunny & R2)
-          values: [false, true, true]
+          values: [false, false, true, true]
         - feature: Site variables and secrets
-          values: [false, true, true]
+          values: [false, false, true, true]
           tooltip: "Store credentials your site needs outside config.yml. Values marked secret are encrypted at rest."
         - feature: Deploy notifications
-          values: [true, true, true]
+          values: [false, true, true, true]
           tooltip: "Currently available for GitHub-hosted sites. GitLab support is on the roadmap."
         - feature: Activity log
-          values: [true, true, true]
+          values: [true, true, true, true]
+    - title: For agencies
+      rows:
+        - feature: Agency dashboard
+          values: [false, false, false, true]
+          tooltip: "Every client organization in one place, with its sites, members and usage."
+        - feature: Sites and seats shared across clients
+          values: [false, false, false, true]
+          tooltip: "Your sites and seats are one pool, used by whichever client organization needs them."
+        - feature: One bill for all client organizations
+          values: [false, false, false, true]
     - title: Access control
       rows:
         - feature: Roles & permissions
-          values: [true, true, true]
+          values: [true, true, true, true]
           tooltip: "Org-level owner and member roles, plus each site's built-in Full access role. Assigning them is free on every plan."
         - feature: Custom/granular roles
-          values: [false, "€19/mo add-on", "Included"]
+          values: [false, false, "Included", "Included"]
           tooltip: "Define named per-collection roles, or a per-member custom override."
     - title: Support
       rows:
         - feature: Community support
-          values: [true, true, true]
-        - feature: Standard email support
-          values: [false, true, true]
-        - feature: Dedicated support & SLA
-          values: [false, false, true]
+          values: [true, true, true, true]
+        - feature: Email support
+          values: [false, false, true, true]
         - feature: Priority support add-on
-          values: [false, "€99/mo per org", "Included"]
+          values: [false, "€99/mo", "€99/mo", "€99/mo"]
+          tooltip: "An answer within one business day."
+        - feature: Pay by invoice
+          values: [false, false, "On request", "On request"]
+        - feature: SLA and dedicated database
+          values: [false, false, false, "On request"]
 ---

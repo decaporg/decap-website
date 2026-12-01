@@ -234,9 +234,9 @@ collections:
         hint: 'Decap Turbo features only: the cheapest plan that includes it. Leave empty for core and roadmap features.'
         options:
           - { label: 'All plans', value: free }
+          - { label: 'Starter and above', value: starter }
           - { label: 'Pro and above', value: pro }
-          - { label: 'Pro add-on (included on Enterprise)', value: pro-addon }
-          - { label: 'Enterprise', value: enterprise }
+          - { label: 'Agency', value: agency }
       - label: Stage
         name: stage
         widget: select
