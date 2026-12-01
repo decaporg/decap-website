@@ -47,7 +47,7 @@ If several of your organizations share one GitHub or GitLab account, they keep t
 
 ## If you are trying Pro today
 
-Your trial carries on as before. If it ends without a subscription, the organization moves to the new Free plan.
+Your trial carries on as before. If you subscribe, you keep the €19 a month your trial started with, and get the new Pro. If the trial ends without a subscription, the organization moves to Free Legacy, like every organization on Free today.
 
 ## If you pay for Pro today
 

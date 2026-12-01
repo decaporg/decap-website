@@ -68,7 +68,7 @@ Creating Free organizations at scale in order to multiply free sites or seats is
 
 ### 7.3 Free Legacy
 
-Every organization that was on the Free plan on 7 December 2026 moved to **Free Legacy** on that date. Free Legacy keeps the conditions Free had then, with no end date: one site, one seat, deploy notifications, and no monthly limit on CMS saves or on content and media beyond fair use (section 7.2).
+Every organization that was on the Free plan on 7 December 2026 moved to **Free Legacy** on that date. An organization that was in a Pro trial on that date moves to Free Legacy too if the trial ends without a subscription, instead of to the Free plan in section 8.5. Free Legacy keeps the conditions Free had then, with no end date: one site, one seat, deploy notifications, and no monthly limit on CMS saves or on content and media beyond fair use (section 7.2).
 
 Free Legacy belongs to the organization, not to a person, and it can't be chosen. For the rule in section 7.2, a Free Legacy organization is the one Free or Starter organization its Git account backs. An organization that leaves Free Legacy, by subscribing to a paid plan or by starting a Pro trial, moves to the Free plan in section 7.1, not back to Free Legacy, if it later stops paying or its trial ends without a subscription.
 
