@@ -78,7 +78,7 @@ Registers a template for a folder collection or an individual file in a file col
   * File collections: Use the name of the file
 * react_component: A React component that renders the collection data. Seven props will be passed to your component during render:
   * entry: Immutable collection containing the entry data.
-  * widgetFor: Returns the appropriate widget preview component for a given field.
+  * widgetFor: Returns the appropriate widget preview component for a given field. It renders only the value, without the field's label, so your template decides where labels go. <span class="version-tag">3.19</span>
   * [widgetsFor](#lists-and-objects): Returns an array of objects with widgets and associated field data. For use with list and object type entries.
   * getAsset: Returns the correct filePath or in-memory preview for uploaded images.
     **Example:**

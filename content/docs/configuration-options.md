@@ -154,6 +154,8 @@ media_processing:
 
 The example above saves supported uploads as WebP, compresses them at 80% quality, strips metadata, center-crops them to 16:9, and resizes them to 1600 x 900.
 
+If an image can't be processed, Decap CMS uploads the original and shows a warning. If you host `decap-cms.js` yourself, keep the `.wasm` files from its `dist` folder next to it for WebP output. <span class="version-tag">3.19</span>
+
 You can also add `media_processing` to an image field. Field-level processing overrides the top-level `media_processing` configuration and is useful when a specific image field needs a different output format, dimensions, quality, or aspect ratio.
 
 **Example:**
