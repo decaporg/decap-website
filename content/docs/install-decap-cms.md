@@ -61,11 +61,13 @@ In the code above, the `script` is loaded from the `jsDelivr` CDN. Should there 
 
 You can also use Decap CMS as an npm module. Wherever you import Decap CMS, it automatically runs, taking over the current page. Make sure the script that imports it only runs on your CMS page.
 
-First install the package and save it to your project:
+First install the package and React, and save them to your project:
 
 ```bash
-npm install decap-cms-app --save
+npm install decap-cms-app react react-dom
 ```
+
+Decap CMS works with React 18 and 19. If your project already uses one of them, keep it. Without `react` and `react-dom` in the command, npm installs React 18 for you. <span class="version-tag">3.19</span>
 
 Then import it (assuming your project has tooling for imports):
 

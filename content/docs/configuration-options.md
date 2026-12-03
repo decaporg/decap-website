@@ -125,6 +125,10 @@ The `media_processing` setting controls image transformations that run in the br
 
 Image transformations apply to JPEG, PNG, and WebP files uploaded directly through Decap CMS. Unsupported image types, such as GIF and SVG, are uploaded unchanged.
 
+If an image can't be processed, Decap CMS uploads the original file unchanged and shows a warning, instead of failing the upload. <span class="version-tag">3.19</span>
+
+WebP output uses a WebAssembly encoder, which `decap-cms.js` loads from the same location as the script. Loaded from jsDelivr or unpkg, it works as is. If you serve `decap-cms.js` yourself from another domain, copy the `.wasm` files from the package's `dist` folder next to it and serve them with an `Access-Control-Allow-Origin` header. Otherwise the encoder can't load, and uploads stay in their original format.
+
 `media_processing` accepts the following options. All options are optional unless marked required.
 
 * `enabled` (required): enables or disables image processing.
