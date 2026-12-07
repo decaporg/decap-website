@@ -15,7 +15,7 @@ Prices are in each vendor's own currency.
 
 | | How it runs | Git hosts | License | Cost | Maintained by | Latest release |
 |---|---|---|---|---|---|---|
-| **Decap CMS** | Admin page in your site, any static site generator | GitHub, GitLab, Bitbucket, Gitea, Forgejo, Azure DevOps, Git Gateway | MIT | Free. Optional hosted [Decap Turbo](/turbo/): free plan, Pro from €19/month | A company (PM d.o.o.) and contributors | {{< stat github="decaporg/decap-cms" metric="latest-release" >}}, {{< stat github="decaporg/decap-cms" metric="latest-release-date" >}} |
+| **Decap CMS** | Admin page in your site, any static site generator | GitHub, GitLab, Bitbucket, Gitea, Forgejo, Azure DevOps, Git Gateway | MIT | Free. Optional hosted [Decap Turbo](/turbo/): free plan, paid plans from €6.90/month | A company (PM d.o.o.) and contributors | {{< stat github="decaporg/decap-cms" metric="latest-release" >}}, {{< stat github="decaporg/decap-cms" metric="latest-release-date" >}} |
 | **Sveltia CMS** | Admin page in your site, any static site generator | GitHub, GitLab, Gitea, Forgejo | MIT | Free | One maintainer | {{< stat github="sveltia/sveltia-cms" metric="latest-release" >}}, {{< stat github="sveltia/sveltia-cms" metric="latest-release-date" >}} (beta) |
 | **TinaCMS** | React admin with a GraphQL API; TypeScript config | GitHub (TinaCloud); self-hosted needs a Node backend and a database | Apache-2.0 | TinaCloud free for 2 users; Team from $29/month per project | SSW (a company) | {{< stat npm="tinacms" metric="latest" >}} |
 | **Pages CMS** | Hosted app, or self-hosted with PostgreSQL | GitHub | MIT | Free | One maintainer | {{< stat github="hunvreus/pagescms" metric="latest-release" >}}, {{< stat github="hunvreus/pagescms" metric="latest-release-date" >}} |

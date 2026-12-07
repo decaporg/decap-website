@@ -3,7 +3,7 @@ title: New Plans for Decap Turbo
 author: Martin Jagodic
 description: Decap Turbo now has four plans. Starter is new at €6.90, Pro includes three sites and custom roles for €24, and Agency is for agencies building sites for clients. Organizations on Free today keep exactly what they have.
 date: 2026-12-07T08:00:00.000Z
-draft: true
+draft: false
 ---
 
 From today, [Decap Turbo](/turbo/) has four plans: Free, Starter, Pro and Agency. Organizations created from now on start on the new Free plan, which has monthly limits.
