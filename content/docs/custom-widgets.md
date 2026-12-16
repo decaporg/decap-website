@@ -99,6 +99,40 @@ collections:
         separator: __
 ```
 
+### Default value
+
+A widget can give its fields a default value (Decap CMS 3.20.0 and later). Register the widget with an object instead of separate arguments, and add `default`:
+
+```js
+CMS.registerWidget({
+  name: 'categories',
+  controlComponent: CategoriesControl,
+  previewComponent: CategoriesPreview,
+  schema,
+  default: [],
+});
+```
+
+The object takes `name`, `controlComponent`, `previewComponent` and `schema`, the same as the arguments above, and these options:
+
+| Option    | Type                     | Description |
+| --------- | ------------------------ | ----------- |
+| `default` | any value, or a function | The value a field using this widget starts with in a new entry or a new list item, when the field has no `default` in its config. A function receives the field's configuration as an Immutable map and returns the value. |
+
+A `default` in the field's config always wins, and `default: null` there keeps the field empty.
+
+Use the value your control shows when it has none. Decap CMS also uses it to validate a required field that has no saved value, such as in an entry saved before the field was added. The boolean widget, for example, uses `false`, because its toggle shows as off.
+
+A function lets the default depend on the field's options:
+
+```js
+CMS.registerWidget({
+  name: 'rating',
+  controlComponent: RatingControl,
+  default: field => field.get('min', 1),
+});
+```
+
 ## `registerEditorComponent`
 
 Register a block level component for the Markdown editor:

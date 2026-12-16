@@ -18,7 +18,8 @@ Deploy preview links will work without configuration when all of the following r
   * The build status must include the word "deploy". To use a status with another name, set [`preview_context`](/docs/backends-overview/#backend-configuration) in `backend` to its exact name.
   * Backends implement specific methodd for finding statuses
     * GitHub: commit status
-    * Azure/Bitbucket/GitLab: Pull Request status
+    * GitLab: commit status of the branch's latest commit
+    * Azure/Bitbucket: Pull Request status
     * Other: implemented by `getStatuses` API function
 
 Any site created using one of the Deploy to Netlify options on our [starters
@@ -37,9 +38,11 @@ Deploy preview links are provided in the editor toolbar, near the publishing con
 
 ### Waiting for builds
 
-Deploy your site preview may take ten seconds or ten minutes, depending on many factors. For maximum
-flexibility, Decap CMS provides a "Check for Preview" refresh button when the deploy preview is
-pending, which a content editor can use to manually check for a finished preview until it's ready:
+Deploy your site preview may take ten seconds or ten minutes, depending on many factors. After each
+save, Decap CMS keeps checking for about two minutes until the deploy for the saved revision
+succeeds, so the link usually appears on its own. If the build takes longer, Decap CMS provides a
+"Check for Preview" refresh button, which a content editor can use to manually check for a finished
+preview until it's ready:
 
 ![Deploy preview link for unpublished content](/img/preview-link-check.png)
 
