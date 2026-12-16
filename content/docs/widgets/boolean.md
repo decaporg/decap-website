@@ -15,7 +15,7 @@ The boolean widget translates a toggle switch input to a true/false value.
 
 **Options**
 
-- `default`: accepts `true` or `false`; defaults to `false` when `required` is set to `false`
+- `default`: accepts `true` or `false`; defaults to `false`, so new entries save `false` unless you set it
 
 **Example config**
 
