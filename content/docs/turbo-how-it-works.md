@@ -2,6 +2,8 @@
 title: How it works
 group: Turbo
 weight: 40
+aliases:
+  - /turbo-how-it-works/
 ---
 
 What Turbo does behind "Login with Turbo", for evaluating whether it fits your setup.

@@ -2,6 +2,8 @@
 title: Billing and plans
 group: Turbo
 weight: 60
+aliases:
+  - /turbo-billing/
 ---
 
 Managing your plan, add-ons and payment details. Tiers and prices are on the [plans page](/turbo/#plans).

@@ -2,6 +2,8 @@
 group: Accounts
 weight: 20
 title: Bitbucket
+aliases:
+  - /bitbucket-backend/
 ---
 
 For repositories stored on [Bitbucket](https://bitbucket.org), the `bitbucket` backend allows CMS users to log in directly with their Bitbucket account. Note that all users must have write access to your content repository for this to work.

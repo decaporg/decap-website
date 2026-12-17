@@ -2,6 +2,8 @@
 group: Configuration
 weight: 10
 title: Configuration Options
+aliases:
+  - /configuration-options/
 ---
 ## Configuration File
 

@@ -15,10 +15,14 @@ https://www.netlifycms.org/* https://decapcms.org/:splat 301!
 /docs/authentication-backends           /docs/backends-overview 301
 /docs/extending                         /docs/custom-widgets 301
 /docs/validation                        /docs/custom-widgets/#advanced-field-validation 301
-/docs/editorial-workflow                /docs/configuration/#publish-mode 301
+/docs/editorial-workflow                /docs/editorial-workflows/ 301
 /docs/test-drive                        /docs/start-with-a-template 301
 /docs/quick-start                       /docs/add-to-your-site 301
 /chat                                   https://discord.gg/KZRDXmTm9v 301
 /docs/update-the-cms-version            /docs/releases 301
 /docs/beta-features/                    /docs/ 301
+
+/docs/media-library                     /docs/configuration-options/#media-library 301
+/docs/media-libraries                   /docs/configuration-options/#media-library 301
+/docs/configuration-options/backend     /docs/configuration-options/#backend 301
 /turbo/join-early-access/*              https://turbo.decapcms.org/signup?utm_source=decapcms.org&utm_medium=website&utm_content=join-early-access 301

@@ -2,6 +2,9 @@
 group: Accounts
 weight: 30
 title: GitHub
+aliases:
+  - /docs/backends/github/
+  - /reference/config/backends/github/
 ---
 For repositories stored on [GitHub](https://github.com), the `github` backend allows CMS users to log in directly with their GitHub account. Note that all users must have push access to your content repository for this to work.
 

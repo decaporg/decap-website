@@ -2,6 +2,8 @@
 title: Troubleshooting & FAQ
 group: Turbo
 weight: 70
+aliases:
+  - /turbo-troubleshooting-faq/
 ---
 
 ## Loading the CMS

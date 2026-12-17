@@ -2,6 +2,8 @@
 title: Getting started
 group: Turbo
 weight: 20
+aliases:
+  - /turbo-getting-started/
 ---
 
 Three steps before your `config.yml` can point at Turbo: create an organization, connect your Git provider, create a site.

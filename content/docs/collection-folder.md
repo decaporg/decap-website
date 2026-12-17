@@ -2,6 +2,9 @@
 group: Collections
 weight: 10
 title: Folder Collections
+aliases:
+  - /docs/collections/
+  - /docs/collection-types/
 ---
 
 Collections with type `folder` display in the left sidebar of the Content page of the editor UI along with other types.

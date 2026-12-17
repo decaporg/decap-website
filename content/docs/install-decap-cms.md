@@ -2,6 +2,8 @@
 group: Add
 weight: 2
 title: 1. Install Decap CMS
+aliases:
+  - /docs/install/
 ---
 
 A static `admin` folder contains all Decap CMS files, stored at the root of your published site. Where you store this folder in the source files depends on your static site generator. Here's the static file location for a few of the most popular static site generators:
