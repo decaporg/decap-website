@@ -38,5 +38,5 @@ If you hook up Decap CMS to your website, you're basically adding a tool for con
 - Get a feel for the UI in the [demo site](https://demo.decapcms.org). (No login required. Click the login button to go straight to the CMS editor UI.)
 - [Start with a template](/docs/start-with-a-template/) to make a Decap CMS-enabled site of your own.
 - Configure your existing site by following a [tutorial](/docs/basic-steps/) or checking [configuration options](/docs/configuration-options/).
-- Ask questions and share ideas in the Decap CMS [community chat](https://decapcms.org/chat).
+- Ask questions and share ideas in the Decap CMS [community chat](/chat).
 - Get involved in new developments and become a [contributor](/docs/contributor-guide/).

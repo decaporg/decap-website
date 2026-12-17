@@ -18,6 +18,7 @@ code:not(pre code) {
   background: #e6e6e6;
   border-radius: 2px;
   padding: 2px 1px;
-  white-space: nowrap;
+  overflow-wrap: break-word;
+  box-decoration-break: clone;
   font-size: var(--font-size-sm);
 }

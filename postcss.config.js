@@ -16,7 +16,7 @@ export default {
         './themes/**/assets/scripts/**/*.js',
       ],
       safelist: {
-        standard: [],
+        standard: [/^algolia-autocomplete/, /^ds-dropdown-menu/],
         deep: [
           /highlight/,
           /services/,

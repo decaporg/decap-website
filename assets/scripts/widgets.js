@@ -10,7 +10,36 @@ document.addEventListener('DOMContentLoaded', function () {
     return
   }
 
-  const showWidget = (widgetTitle) => {
+  // "Markdown (deprecated)" -> "markdown", so #Markdown, #markdown and
+  // #Markdown%20(deprecated) all find the same tab.
+  const normalize = (value) =>
+    value
+      .toLowerCase()
+      .replace(/\(.*?\)/g, '')
+      .replace(/[^a-z0-9]/g, '')
+
+  // Accepts #Relation, #relation and #widget-Relation (the form search results link to).
+  const widgetFromHash = () => {
+    let hash = window.location.hash.slice(1)
+
+    try {
+      hash = decodeURIComponent(hash)
+    } catch (e) {
+      // keep the raw hash
+    }
+
+    hash = normalize(hash.replace(/^widget-/i, ''))
+
+    if (!hash) {
+      return null
+    }
+
+    const match = buttons.find((button) => normalize(button.getAttribute('data-widget') || '') === hash)
+
+    return match ? match.getAttribute('data-widget') : null
+  }
+
+  const showWidget = (widgetTitle, historyMode) => {
     widgets.forEach((widget) => {
       widget.style.display = widget.id === `widget-${widgetTitle}` ? 'block' : 'none'
     })
@@ -23,24 +52,10 @@ document.addEventListener('DOMContentLoaded', function () {
       button.classList.toggle('button--grey', !isActive)
     })
 
-    window.history.pushState(null, null, `#${widgetTitle}`)
-  }
-
-  const activateHashWidget = (shouldScroll = false) => {
-    const hash = window.location.hash.replace('#', '')
-    const firstWidget = buttons[0]?.getAttribute('data-widget')
-    const targetWidget = hash && document.getElementById(`widget-${hash}`)
-      ? hash
-      : firstWidget
-
-    if (!targetWidget) {
-      return
-    }
-
-    showWidget(targetWidget)
-
-    if (shouldScroll && hash && nav) {
-      nav.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    if (historyMode === 'push') {
+      window.history.pushState(null, '', `#${widgetTitle}`)
+    } else if (historyMode === 'replace') {
+      window.history.replaceState(null, '', `#${widgetTitle}`)
     }
   }
 
@@ -49,16 +64,31 @@ document.addEventListener('DOMContentLoaded', function () {
       const widgetTitle = this.getAttribute('data-widget')
 
       if (widgetTitle) {
-        showWidget(widgetTitle)
+        showWidget(widgetTitle, 'push')
       }
     })
   })
 
-  activateHashWidget(true)
+  // On load: open the widget named in the hash, normalizing the URL to #Title,
+  // or the first widget without touching the URL.
+  const initialWidget = widgetFromHash()
 
+  if (initialWidget) {
+    showWidget(initialWidget, 'replace')
+
+    if (nav) {
+      nav.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    }
+  } else {
+    showWidget(buttons[0].getAttribute('data-widget'))
+  }
+
+  // Back/forward and links to #Title. Other anchors (headings, skip link) are left alone.
   window.addEventListener('hashchange', function () {
-    if (window.location.hash) {
-      activateHashWidget()
+    const widgetTitle = widgetFromHash()
+
+    if (widgetTitle) {
+      showWidget(widgetTitle)
     }
   })
 })

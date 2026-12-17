@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{{ with .Title }}{{ . }} | {{ end }}{{ site.Title }}</title>
+  <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ with .Title }}{{ . }} | {{ end }}Decap CMS{{ end }}</title>
   <meta name="description" content="{{ .Description | default site.Params.description }}">
   <link rel="icon" href="{{ "img/favicon/favicon-32x32.png" | relURL }}">
   <link rel="canonical" href="{{ .Params.canonical_url | default .Permalink }}">

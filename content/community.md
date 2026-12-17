@@ -67,7 +67,7 @@ sections:
       - title: Blog
         description: Product updates, release posts, migration guides, and ecosystem announcements.
         link:
-          href: /blog
+          href: /blog/
           text: Read the blog
       - title: X
         description: Sometimes we participate on X

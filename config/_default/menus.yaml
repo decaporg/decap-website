@@ -4,7 +4,7 @@ main:
     identifier: resources
     weight: 10
   - name: Documentation
-    url: /docs/intro
+    url: /docs/intro/
     parent: resources
     weight: 11
   - name: Blog

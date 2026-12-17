@@ -4,7 +4,7 @@ description: >-
   Decap Turbo is our new SaaS upgrade for teams using Decap CMS, focused on CMS performance, centralized authentication, and granular permissions. You can sign up today.
 date: 2026-05-05T06:00:00.000Z
 author: Martin Jagodic
-image: /img/turbo-speed.svg
+image: /icons/turbo-speed.svg
 ---
 Decap Turbo is a cloud-based upgrade for teams already using Decap CMS in production. It is built to remove the operational overhead around auth and permissions, while making the CMS experience noticeably faster for editors.
 
@@ -46,4 +46,4 @@ The APIs of Git providers are not built for high-performance CMS workflows. Turb
 
 ## Get started
 
-Decap Turbo is in public preview. Sign up directly on our [Turbo page](/turbo).
+Decap Turbo is in public preview. Sign up directly on our [Turbo page](/turbo/).

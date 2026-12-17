@@ -12,7 +12,7 @@ hero:
     - "Supports all major Git providers"
   buttons:
     - text: "Go to docs"
-      href: "/docs/"
+      href: "/docs/intro/"
       class: "button--primary"
     - text: "Try the interactive demo"
       href: "https://demo.decapcms.org"
@@ -58,7 +58,7 @@ comparison:
       theme: "core"
       button:
         text: "View docs"
-        href: "/docs/"
+        href: "/docs/intro/"
         class: "button--secondary"
       features:
         - "Open-source and self-hosted"
@@ -95,7 +95,7 @@ templateBanner:
   description: "Start with a template or add Decap CMS to an existing project. It's a flexible way to bring content editing into modern web workflows without changing the foundations of your site."
   buttons:
     - text: "Go to docs"
-      href: "/docs/"
+      href: "/docs/intro/"
       class: "button--primary"
     - text: "Start with a template"
       href: "/docs/start-with-a-template/"

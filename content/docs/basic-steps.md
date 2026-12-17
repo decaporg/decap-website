@@ -19,7 +19,7 @@ Check out the [general overview](/docs/intro/) to see what the installation proc
 
 The most common backends are GitHub, GitLab, Bitbucket, and Azure. The backend serves two purposes: Secure access to your website's Decap CMS and allows it to read and update content files in your Git repo. More information about configuring the backend can be found [in the backends overview](/docs/backends-overview/).
 
-If you are experimenting with Decap CMS or developing, you can connect to it via a [local Git repository instead](/docs/working-with-a-local-git-repository/) of a remote backend.
+If you are experimenting with Decap CMS or developing, you can connect to it via a [local Git repository instead](/docs/decap-proxy/) of a remote backend.
 
 **3. Configure Decap CMS**
 

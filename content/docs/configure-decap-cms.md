@@ -20,7 +20,7 @@ backend:
 
 _(For Bitbucket repositories, use the [Bitbucket backend](/docs/bitbucket-backend/) instructions instead.)_
 
-The configuration above specifies your backend protocol and your publication branch. Git Gateway is an open source API that acts as a proxy between authenticated users of your site and your site repo. (We'll get to the details of that in the [Authentication section](#authentication) below.) If you leave out the `branch` declaration, it defaults to `master`.
+The configuration above specifies your backend protocol and your publication branch. Git Gateway is an open source API that acts as a proxy between authenticated users of your site and your site repo. (Authentication is set up in [Choosing a Backend](/docs/choosing-a-backend/).) If you leave out the `branch` declaration, it defaults to `master`.
 
 ### Media and Public Folders
 
@@ -31,7 +31,7 @@ Decap CMS allows users to upload images directly within the editor. For this to 
 media_folder: "images/uploads" # Media files will be stored in the repo under images/uploads
 ```
 
-If you're creating a new folder for uploaded media, you'll need to know where your static site generator expects static files. You can refer to the paths outlined above in [App File Structure](#app-file-structure), and put your media folder in the same location where you put the `admin` folder.
+If you're creating a new folder for uploaded media, you'll need to know where your static site generator expects static files. You can refer to the static file locations listed in [Install Decap CMS](/docs/install-decap-cms/), and put your media folder in the same location where you put the `admin` folder.
 
 Note that the `media_folder` file path is relative to the project root, so the example above would work for Jekyll, GitBook, or any other generator that stores static files at the project root. However, it would not work for Hugo, Hexo, Middleman, or others that store static files in a subfolder. Here's an example that could work for a Hugo site:
 

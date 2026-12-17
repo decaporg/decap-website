@@ -41,3 +41,13 @@
     }
   }
 }
+
+// DocSearch sets the results dropdown to min-width: 500px, which runs off
+// narrow screens. Below the sm breakpoint, match the search field's width.
+@include breakpoint-down(sm) {
+  .docsearch .algolia-autocomplete .ds-dropdown-menu {
+    min-width: 0;
+    width: 100%;
+    max-width: 100%;
+  }
+}

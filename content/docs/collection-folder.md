@@ -146,7 +146,7 @@ And for the image field being populated with a value of `image.png`.
 
 **Available template tags:**
 
-Supports all of the [`slug` templates](/docs/configuration-options#slug) and:
+Supports all of the [`slug` templates](/docs/configuration-options/#slug) and:
 
 * `{{dirname}}` The path to the file's parent directory, relative to the collection's `folder`.
 * `{{filename}}` The file name without the extension part.

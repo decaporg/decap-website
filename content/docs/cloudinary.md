@@ -55,8 +55,8 @@ The following options are used to configure the Media Library. All options are l
 ### Media library behavior
 
 * `default_transformations` _\- only the first [image transformation](#image-transformations) is used, be sure to use the `SDK Parameter` column transformation names from the_ [_transformation reference_](https://cloudinary.com/documentation/image_transformation_reference)
-* `max_files` _\- has no impact on images inside the [Markdown widget](/docs/widgets/#markdown)_. Refer to [Media Library documentation](https://cloudinary.com/documentation/media_library_widget#3_set_the_configuration_options) for details on this property
-* `multiple` _\- has no impact on images inside the [Markdown widget](/docs/widgets/#markdown)_. Refer to [Media Library documentation](https://cloudinary.com/documentation/media_library_widget#3_set_the_configuration_options) for details on this property
+* `max_files` _\- has no impact on images inside the [Markdown widget](/docs/widgets/markdown/)_. Refer to [Media Library documentation](https://cloudinary.com/documentation/media_library_widget#3_set_the_configuration_options) for details on this property
+* `multiple` _\- has no impact on images inside the [Markdown widget](/docs/widgets/markdown/)_. Refer to [Media Library documentation](https://cloudinary.com/documentation/media_library_widget#3_set_the_configuration_options) for details on this property
 
 ## Image transformations
 

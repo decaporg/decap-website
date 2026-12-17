@@ -21,7 +21,7 @@ npm run dev
 
 For nuxt 3 apps and above use the \`public/\` folder instead of \`/static\` which is for nuxt 2.
 
-In the `static/` directory, create a new directory `admin/`. Inside that directory you'll create two files, your `index.html` and a `config.yml`. Per the [Decap CMS documentation](/docs/add-to-your-site/), we'll set the content of `static/admin/index.html` to the following:
+In the `static/` directory, create a new directory `admin/`. Inside that directory you'll create two files, your `index.html` and a `config.yml`. Per the [Decap CMS documentation](/docs/basic-steps/), we'll set the content of `static/admin/index.html` to the following:
 
 ```html
 <!DOCTYPE html>

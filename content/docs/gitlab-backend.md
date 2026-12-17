@@ -12,9 +12,9 @@ For repositories stored on [GitLab](https://gitlab.com), the `gitlab` backend al
 
 The GitLab API allows for three types of OAuth2 flows:
 
-* [Authorization Code Flow](https://docs.gitlab.com/ce/api/oauth2.html#authorization-code-flow), which works much like the GitHub OAuth flow described above.
-* [Authorization Code with PKCE Flow](https://docs.gitlab.com/ce/api/oauth2.html#authorization-code-with-proof-key-for-code-exchange-pkce), which operates *without* the need for an authentication server.
-* (DEPRECATED [Implicit Grant Flow](https://docs.gitlab.com/ce/api/oauth2.html#implicit-grant-flow), which operates *without* the need for an authentication server.
+* [Authorization Code Flow](https://docs.gitlab.com/api/oauth2/#authorization-code-flow), which works much like the GitHub OAuth flow described above.
+* [Authorization Code with PKCE Flow](https://docs.gitlab.com/api/oauth2/#authorization-code-with-proof-key-for-code-exchange-pkce), which operates *without* the need for an authentication server.
+* (DEPRECATED [Implicit Grant Flow](https://docs.gitlab.com/api/oauth2/#supported-oauth-20-flows), which operates *without* the need for an authentication server.
 
 ## Authorization Code Flow with Netlify
 
