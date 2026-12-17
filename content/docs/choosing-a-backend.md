@@ -7,7 +7,7 @@ Now that you have your Decap CMS files in place and configured, all that's left 
 
 To follow this guide, you need a [Netlify](https://app.netlify.com) account. If you don't have one, you can [sign up for free](https://app.netlify.com/signup).
 
-You can learn about other authentication options in the [Backends](/docs/backends-overview) doc.
+You can learn about other authentication options in the [Backends](/docs/backends-overview/) doc.
 
 If you'd rather not run auth yourself and want your editors to skip Git host accounts entirely, [Decap Turbo](/docs/turbo-overview/) is a hosted backend that also proxies and caches your Git host's API. It's a paid service with a free tier, and doesn't need Netlify.
 
