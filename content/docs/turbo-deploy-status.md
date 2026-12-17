@@ -12,7 +12,7 @@ Saving tells an editor their change was committed, not that the site has rebuilt
 
 > **Your change to "Spring menu" is live** · View entry
 
-It's asynchronous — the save toast goes away, the editor carries on, the notification arrives on its own. Where a collection sets a [`preview_path`](../deploy-preview-links/#configuring-preview-paths) the link opens that entry's page; one deploy carrying several changes produces one "3 changes are live".
+It's asynchronous — the save toast goes away, the editor carries on, the notification arrives on its own. Where a collection sets a [`preview_path`](/docs/deploy-preview-links/#configuring-preview-paths) the link opens that entry's page; one deploy carrying several changes produces one "3 changes are live".
 
 ## The Deploys page
 
@@ -30,7 +30,7 @@ Filter by reported-by, state or branch, sort any column, and page through the mo
 
 **Unknown** replaces a build still marked running half an hour after anything last mentioned it. Usually a deploy preview whose branch was deleted mid-build — merging an editorial-workflow entry removes its `cms/…` branch, and some hosts then abandon the build silently. The published deploy is unaffected.
 
-**"Nothing has been reported since your change of…"** means half an hour has passed since a save with nothing reported at all, so the page stops claiming anything rather than leaving an old success marked Live. It isn't proof of a problem, but a build failing before the step that reports the deploy is the usual cause — see [reporting failures](../turbo-deploy-status-setup/#github-actions-report-failures-too).
+**"Nothing has been reported since your change of…"** means half an hour has passed since a save with nothing reported at all, so the page stops claiming anything rather than leaving an old success marked Live. It isn't proof of a problem, but a build failing before the step that reports the deploy is the usual cause — see [reporting failures](/docs/turbo-deploy-status-setup/#github-actions-report-failures-too).
 
 ## Does your host need setting up?
 
@@ -41,9 +41,9 @@ Depends on whether it reports deploys to GitHub. Most do.
 | Vercel | Nothing |
 | Cloudflare Pages | Nothing |
 | GitHub Pages | Nothing |
-| GitHub Actions building the site itself | [Report failures](../turbo-deploy-status-setup/#github-actions-report-failures-too) |
-| **Netlify** | [Add the webhook](../turbo-deploy-status-setup/#netlify) |
-| Anything else | [Add the webhook](../turbo-deploy-status-setup/#any-other-host) |
+| GitHub Actions building the site itself | [Report failures](/docs/turbo-deploy-status-setup/#github-actions-report-failures-too) |
+| **Netlify** | [Add the webhook](/docs/turbo-deploy-status-setup/#netlify) |
+| Anything else | [Add the webhook](/docs/turbo-deploy-status-setup/#any-other-host) |
 
 For the "nothing" hosts the Decap GitHub App already listens for `deployment_status`, `check_run`, `status` and `page_build`. Two caveats: Vercel's `deployment_status` webhook can be switched off, in which case use the webhook instead; and Cloudflare Pages doesn't report builds it skips.
 
@@ -51,7 +51,7 @@ For the "nothing" hosts the Decap GitHub App already listens for `deployment_sta
 
 Deploys of `cms/…` branches are recorded and shown with their branch and environment, so you can see whether an entry in review has a working preview.
 
-They never produce a notification and never feed the band at the top of the page. "Your change is live" is a claim about the published site, and an entry in review hasn't been published — for that, use [deploy preview links](../deploy-preview-links/).
+They never produce a notification and never feed the band at the top of the page. "Your change is live" is a claim about the published site, and an entry in review hasn't been published — for that, use [deploy preview links](/docs/deploy-preview-links/).
 
 ## Cancelled and superseded builds
 
@@ -96,4 +96,4 @@ Use the name shown in the **Reported by** column.
 3. **Check the branch.** Only the branch the site publishes from is recorded.
 4. **Check the GitHub App.** An installation predating deploy status needs its new read permissions approved by an org owner.
 5. **Rotated the secret?** The old one stops working immediately. On Netlify, update all three notifications.
-6. **Deploy previews only?** Those are deliberately ignored here — use [deploy preview links](../deploy-preview-links/) instead.
+6. **Deploy previews only?** Those are deliberately ignored here — use [deploy preview links](/docs/deploy-preview-links/) instead.

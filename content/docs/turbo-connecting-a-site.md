@@ -4,7 +4,7 @@ group: Turbo
 weight: 30
 ---
 
-Once you've [created a site](../turbo-getting-started/#create-a-site), switch your backend to `turbo-github`, or `turbo-gitlab` if the repo is on GitLab.
+Once you've [created a site](/docs/turbo-getting-started/#create-a-site), switch your backend to `turbo-github`, or `turbo-gitlab` if the repo is on GitLab.
 
 <div style="position:relative;padding-top:56.25%;"><iframe src="https://player.mediadelivery.net/embed/756464/b3030891-23dc-4cf0-852c-7660eb538859?autoplay=false&loop=false&muted=false&preload=false&responsive=true" loading="lazy" style="border:0;position:absolute;top:0;height:100%;width:100%;" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;fullscreen;" allowfullscreen="true"></iframe></div>
 
@@ -46,7 +46,7 @@ These behave differently from every other backend, and differently from each oth
 
 ## Logging in
 
-The login screen shows **Login with Turbo** and opens a popup. You need [access to that specific site](../turbo-roles-and-members/) — a Turbo account alone isn't enough.
+The login screen shows **Login with Turbo** and opens a popup. You need [access to that specific site](/docs/turbo-roles-and-members/) — a Turbo account alone isn't enough.
 
 Sessions refresh in the background, so editors aren't logged out mid-edit.
 
@@ -68,13 +68,13 @@ The rules:
 - **The `*` never spans a dot.** `*.example.com` matches `preview.example.com` but not `a.b.example.com`.
 - **Put your main admin URL first.** The organization dashboard links to the first URL in the list.
 
-Each origin keeps its own login, so an editor opening a deploy preview logs in once there too. They still need [access to the site](../turbo-roles-and-members/); a matching URL doesn't grant it.
+Each origin keeps its own login, so an editor opening a deploy preview logs in once there too. They still need [access to the site](/docs/turbo-roles-and-members/); a matching URL doesn't grant it.
 
 ## Commit attribution
 
 Different on each backend — check your own `git log` before assuming.
 
-**GitLab** sends your Turbo display name and account email as `author_name` and `author_email`, so you are the commit author. The committer is the GitLab account that authorized the [Git connection](../turbo-getting-started/#connect-your-git-provider).
+**GitLab** sends your Turbo display name and account email as `author_name` and `author_email`, so you are the commit author. The committer is the GitLab account that authorized the [Git connection](/docs/turbo-getting-started/#connect-your-git-provider).
 
 **GitHub** makes the App the author and credits you on a trailer:
 
@@ -90,7 +90,7 @@ GitHub's `createCommitOnBranch` authors as whoever holds the token, with no over
 
 ## Config path
 
-Turbo reads your collections from the file at the site's **config path** to support [per-collection permissions](../turbo-roles-and-members/#site-roles).
+Turbo reads your collections from the file at the site's **config path** to support [per-collection permissions](/docs/turbo-roles-and-members/#site-roles).
 
 | Generator | Typical path |
 |---|---|
@@ -100,4 +100,4 @@ Turbo reads your collections from the file at the site's **config path** to supp
 
 ## Media uploads
 
-To keep uploads out of your repo, see [Media library](../turbo-media-proxy/). Pro and above.
+To keep uploads out of your repo, see [Media library](/docs/turbo-media-proxy/). Pro and above.

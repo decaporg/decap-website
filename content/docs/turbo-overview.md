@@ -13,14 +13,14 @@ Your content stays in your own Git repository. Every save is still a commit on t
 
 ## In this section
 
-- **[Getting started](../turbo-getting-started/)** — create an organization, connect your Git provider, create a site.
-- **[Connecting a site](../turbo-connecting-a-site/)** — point an existing `config.yml` at Turbo.
-- **[How it works](../turbo-how-it-works/)** — the org/site model, the proxy, and the login flow.
-- **[Deploy status](../turbo-deploy-status/)** — tell editors when their change is live. GitHub repositories only.
-- **[Deploy status setup](../turbo-deploy-status-setup/)** — the webhook, for hosts that don't report to GitHub.
-- **[Organizations, sites, and roles](../turbo-roles-and-members/)** — access control and invitations.
-- **[Media library](../turbo-media-proxy/)** — S3-compatible storage for uploads. Pro and above.
-- **[Billing and plans](../turbo-billing/)** — upgrading, downgrading, invoices, and request limits.
-- **[Troubleshooting & FAQ](../turbo-troubleshooting-faq/)** — common errors.
+- **[Getting started](/docs/turbo-getting-started/)** — create an organization, connect your Git provider, create a site.
+- **[Connecting a site](/docs/turbo-connecting-a-site/)** — point an existing `config.yml` at Turbo.
+- **[How it works](/docs/turbo-how-it-works/)** — the org/site model, the proxy, and the login flow.
+- **[Deploy status](/docs/turbo-deploy-status/)** — tell editors when their change is live. GitHub repositories only.
+- **[Deploy status setup](/docs/turbo-deploy-status-setup/)** — the webhook, for hosts that don't report to GitHub.
+- **[Organizations, sites, and roles](/docs/turbo-roles-and-members/)** — access control and invitations.
+- **[Media library](/docs/turbo-media-proxy/)** — S3-compatible storage for uploads. Pro and above.
+- **[Billing and plans](/docs/turbo-billing/)** — upgrading, downgrading, invoices, and request limits.
+- **[Troubleshooting & FAQ](/docs/turbo-troubleshooting-faq/)** — common errors.
 
 Pricing and the plan comparison live on the [product page](/turbo/).

@@ -25,14 +25,14 @@ Deploy preview links will work without configuration when all of the following r
     * Other: implemented by `getStatuses` API function
 
 Any site created using one of the Deploy to Netlify options on our [starters
-page](../start-with-a-template) will automatically meet these criteria (barring any changes made to
-your Netlify settings), but you may need to [update](../update-the-cms-version) your Decap CMS version to get the
+page](/docs/start-with-a-template/) will automatically meet these criteria (barring any changes made to
+your Netlify settings), but you may need to [update](/docs/releases/) your Decap CMS version to get the
 functionality.
 
 **Note:** If you're using a custom backend (one that is not included with Decap CMS), please check the
 documentation for that backend for more information about enabling deploy preview links.
 
-**Not the same as deploy status.** Preview links answer "what would this unpublished change look like"; [deploy status](../turbo-deploy-status/) — available on Decap Turbo — answers "has the change I published actually shipped to the live site". They use different signals and can be used together.
+**Not the same as deploy status.** Preview links answer "what would this unpublished change look like"; [deploy status](/docs/turbo-deploy-status/) — available on Decap Turbo — answers "has the change I published actually shipped to the live site". They use different signals and can be used together.
 
 Deploy preview links are provided in the editor toolbar, near the publishing controls:
 
@@ -84,7 +84,7 @@ preview path to create a URL to a specific blog post.
 
 **Note:** `{{slug}}` in `preview_path` is different than `{{slug}}` in `slug`. In the `slug`
 template, `{{slug}}` is only the url-safe [identifier
-field](../configuration-options/#identifier_field), while in the `preview_path` template, `{{slug}}`
+field](/docs/configuration-options/#identifier_field), while in the `preview_path` template, `{{slug}}`
 is the entire slug for the entry. For example:
 
 ```yaml
@@ -104,7 +104,7 @@ parameters as well, similar to the `slug` configuration, except `preview_path` p
 based on a date value from the entry, just like static site generators do. Decap CMS will attempt
 to infer an obvious date field, but you can also specify which date field to use for `preview_path`
 template tags by using
-[`preview_path_date_field`](../configuration-options/#preview_path_date_field).
+[`preview_path_date_field`](/docs/configuration-options/#preview_path_date_field).
 
 Together with your other field values, dates can be used to configure most URL schemes available
 through static site generators.

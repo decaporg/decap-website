@@ -15,7 +15,7 @@ An **organization** owns **sites**; each site is one Decap CMS install. Access i
 - **Organization membership** — owner or member. This is the paid seat.
 - **Site membership** — a role on one site, on top of a seat.
 
-Accepting any invitation grants org membership, even one whose only purpose was site access. That is why billing is per seat, not per site grant: once someone holds a seat you can add them to as many of your sites as you like at no extra cost. See [Organizations, sites, and roles](../turbo-roles-and-members/).
+Accepting any invitation grants org membership, even one whose only purpose was site access. That is why billing is per seat, not per site grant: once someone holds a seat you can add them to as many of your sites as you like at no extra cost. See [Organizations, sites, and roles](/docs/turbo-roles-and-members/).
 
 ## Content stays in Git
 
@@ -23,7 +23,7 @@ Every save is a real commit in your GitHub or GitLab repo, on the branch you con
 
 ## Editors don't need a Git host account
 
-The standard backends make each editor authenticate with GitHub or GitLab, which means each editor needs write access to your repo. Turbo authenticates editors against their Turbo account and makes the Git API calls server-side, using the organization's [Git connection](../turbo-getting-started/#connect-your-git-provider).
+The standard backends make each editor authenticate with GitHub or GitLab, which means each editor needs write access to your repo. Turbo authenticates editors against their Turbo account and makes the Git API calls server-side, using the organization's [Git connection](/docs/turbo-getting-started/#connect-your-git-provider).
 
 So: no Git host accounts for editors, no repo collaborator list to maintain, and access governed entirely by Turbo membership.
 
@@ -46,4 +46,4 @@ The CMS accepts that handoff only from the exact origin it expects, so another p
 
 ## Permissions are enforced server-side
 
-With [per-collection permissions](../turbo-roles-and-members/#site-roles), a collection someone can't access is hidden from their CMS UI — that's convenience. The check that matters runs on Turbo's servers on every read and write, whatever the UI showed.
+With [per-collection permissions](/docs/turbo-roles-and-members/#site-roles), a collection someone can't access is hidden from their CMS UI — that's convenience. The check that matters runs on Turbo's servers on every read and write, whatever the UI showed.

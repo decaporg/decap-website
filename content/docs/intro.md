@@ -29,14 +29,14 @@ With this in mind, you can:
 
 * Use Decap CMS without Netlify and deploy your site where you always have, hooking up your own CI, site hosting, CDN, etc.
 * Use Netlify without Decap CMS and edit your static site in your code editor.
-* Or, use them together and have a fully-working CMS-enabled site with [one click](../start-with-a-template/)!
+* Or, use them together and have a fully-working CMS-enabled site with [one click](/docs/start-with-a-template/)!
 
 If you hook up Decap CMS to your website, you're basically adding a tool for content editors to make commits to your site repository without touching code or learning Git.
 
 ### Find out more
 
 - Get a feel for the UI in the [demo site](https://demo.decapcms.org). (No login required. Click the login button to go straight to the CMS editor UI.)
-- [Start with a template](../start-with-a-template/) to make a Decap CMS-enabled site of your own.
-- Configure your existing site by following a [tutorial](../basic-steps/) or checking [configuration options](../configuration-options).
+- [Start with a template](/docs/start-with-a-template/) to make a Decap CMS-enabled site of your own.
+- Configure your existing site by following a [tutorial](/docs/basic-steps/) or checking [configuration options](/docs/configuration-options/).
 - Ask questions and share ideas in the Decap CMS [community chat](https://decapcms.org/chat).
-- Get involved in new developments and become a [contributor](../contributor-guide/).
+- Get involved in new developments and become a [contributor](/docs/contributor-guide/).

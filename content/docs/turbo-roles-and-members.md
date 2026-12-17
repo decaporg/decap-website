@@ -28,7 +28,7 @@ Each site member gets a role on that site:
 
 ![Editing a custom role, with per-collection access](/img/turbo-custom-role.png)
 
-Restrictions are [enforced server-side](../turbo-how-it-works/#permissions-are-enforced-server-side), not just hidden in the UI.
+Restrictions are [enforced server-side](/docs/turbo-how-it-works/#permissions-are-enforced-server-side), not just hidden in the UI.
 
 Creating and editing custom roles needs **Pro** or above ([plans](/turbo/#plans)), where they're included. Without it every member is on Full access. Deleting a custom role puts anyone holding it back on Full access.
 
@@ -42,7 +42,7 @@ Someone who already has a Turbo account can be added directly, with no invitatio
 
 ## Site variables
 
-**Pro and above.** Each site has a key/value store on its **Variables** tab, owner-only — config and credentials scoped to that site, including the [media library](../turbo-media-proxy/) credentials.
+**Pro and above.** Each site has a key/value store on its **Variables** tab, owner-only — config and credentials scoped to that site, including the [media library](/docs/turbo-media-proxy/) credentials.
 
 Marking a variable **secret** encrypts it at rest and masks it in the UI; it can be replaced but never read back. Non-secret values are stored and displayed as plain text.
 

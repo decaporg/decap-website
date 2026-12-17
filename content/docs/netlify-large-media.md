@@ -15,8 +15,8 @@ If you have a Netlify site with Large Media enabled, Decap CMS (version 2.6.0 an
 
 To use Netlify Large Media with Decap CMS, you will need to do the following:
 
-* [Upgrade Decap CMS](/docs/update-the-cms-version/) to version 2.6.0 or above.
-* Configure Decap CMS to use the [Git Gateway backend with Netlify Identity](/docs/git-gateway-backend/#git-gateway-with-netlify-identity).
+* [Upgrade Decap CMS](/docs/releases/) to version 2.6.0 or above.
+* Configure Decap CMS to use the [Git Gateway backend with Netlify Identity](/docs/git-gateway-backend/#git-gateway-with-netlify).
 * Configure the Netlify site and connected repository to use Large Media, following the [Large Media docs on Netlify](https://www.netlify.com/docs/large-media/).
 
 When these are complete, you can use Decap CMS as normal, and the configured asset files will automatically be handled by Netlify Large Media.

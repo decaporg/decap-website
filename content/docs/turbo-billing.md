@@ -58,7 +58,7 @@ Downgrading is scheduled for the end of the current billing period — you keep 
 
 When it takes effect, or if a subscription is cancelled for payment reasons:
 
-- Every site except one is [locked](../turbo-roles-and-members/#site-locking). You choose which to keep active.
+- Every site except one is [locked](/docs/turbo-roles-and-members/#site-locking). You choose which to keep active.
 - Every organization member other than the owner is locked out.
 - Pending invitations are revoked.
 
@@ -84,7 +84,7 @@ Free, Starter and Pro count **CMS saves** and **content and media** per monthly 
 - **On Free,** a new period starts each month on the day of the month the organization started on Free: the day it was created, or the day it moved to Free from a paid plan or a trial.
 
 - **A CMS save** is one commit Turbo makes for an editor: saving or publishing an entry, together with any media uploaded with it.
-- **Content and media** is the size of the files in those saves, counted at their real size. Turbo stores no media itself: files go to your repository, or to your own bucket through the [media library](../turbo-media-proxy/), which doesn't count here.
+- **Content and media** is the size of the files in those saves, counted at their real size. Turbo stores no media itself: files go to your repository, or to your own bucket through the [media library](/docs/turbo-media-proxy/), which doesn't count here.
 
 Owners (or the billing address, if one is confirmed) get an email at 75%, 90% and 97% of a limit, and the dashboard shows a banner to everyone in the organization from 75%. The save that reaches a limit goes through. After that, saving through the CMS pauses until the next period starts or until the organization upgrades, and the editor sees why when they try to save. Reading and previewing keep working, nothing already saved is affected, and nothing is charged.
 
@@ -103,7 +103,7 @@ A Pro organization with two extra sites gets 60,000. An organization on the Pro 
 
 **Counted:** everything an editor's CMS session sends through the Git proxy — loading collections, opening entries, saving, publishing, and repo-hosted media. Requests Turbo answers from its own store count too, since the ceiling is measured at the proxy's front door.
 
-**Not counted:** the Turbo dashboard itself, and media served through the [media library](../turbo-media-proxy/), which doesn't touch the Git proxy.
+**Not counted:** the Turbo dashboard itself, and media served through the [media library](/docs/turbo-media-proxy/), which doesn't touch the Git proxy.
 
 It's a burst backstop, sized so a compromised account or runaway script can't exhaust shared capacity. Editorial work sits orders of magnitude below it; the realistic way to hit it is the first sync of a very large repository.
 

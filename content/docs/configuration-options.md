@@ -16,7 +16,7 @@ Alternatively, you can specify a custom config file using a link tag:
 <link href="path/to/config.yml" type="text/yaml" rel="cms-config-url">
 ```
 
-To see working configuration examples, you can [start from a template](../start-with-a-template) or check out the [CMS demo site](https://demo.decapcms.org). (No login required: click the login button and the CMS will open.) You can refer to the demo [configuration code](https://github.com/decaporg/decap-cms/blob/master/dev-test/config.yml) to see how each option was configured.
+To see working configuration examples, you can [start from a template](/docs/start-with-a-template/) or check out the [CMS demo site](https://demo.decapcms.org). (No login required: click the login button and the CMS will open.) You can refer to the demo [configuration code](https://github.com/decaporg/decap-cms/blob/master/dev-test/config.yml) to see how each option was configured.
 
 You can find details about all configuration options below. Note that [YAML syntax](https://en.wikipedia.org/wiki/YAML#Basic_components) allows lists and objects to be written in block or inline style, and the code samples below include a mix of both.
 
@@ -24,7 +24,7 @@ You can find details about all configuration options below. Note that [YAML synt
 
 *This setting is required.*
 
-The `backend` option specifies how to access the content for your site, including authentication. Full details and code samples can be found in [Backends](/docs/backends-overview).
+The `backend` option specifies how to access the content for your site, including authentication. Full details and code samples can be found in [Backends](/docs/backends-overview/).
 
 **Note**: no matter where you access Decap CMS — whether running locally, in a staging environment, or in your published site — it will always fetch and commit files in your hosted repository (for example, on GitHub), on the branch you configured in your Decap CMS config.yml file. This means that content fetched in the admin UI will match the content in the repository, which may be different from your locally running site. It also means that content saved using the admin UI will save directly to the hosted repository, even if you're running the UI locally or in staging. If you want to have your local CMS write to a local repository, try the `local_backend` setting, [currently in beta](/docs/working-with-a-local-git-repository/).
 
@@ -279,7 +279,7 @@ The available locales are `ar`, `bg`, `ca`, `cs`, `da`, `de`, `en`, `es`, `fa`, 
 
 ## Show Preview Links
 
-[Deploy preview links](../deploy-preview-links) can be disabled by setting `show_preview_links` to `false`.
+[Deploy preview links](/docs/deploy-preview-links/) can be disabled by setting `show_preview_links` to `false`.
 
 **Example:**
 
@@ -344,7 +344,7 @@ The `collections` setting is the heart of your Decap CMS configuration, as it de
 
 `collections` accepts a list of collection objects, each with the following options:
 
-* `name` (required): unique identifier for the collection, used as the key when referenced in other contexts (like the [relation widget](../widgets/#relation))
+* `name` (required): unique identifier for the collection, used as the key when referenced in other contexts (like the [relation widget](/docs/widgets/relation/))
 * `identifier_field`: see detailed description below
 * `label`: label for the collection in the editor UI; defaults to the value of `name`
 * `label_singular`: singular label for certain elements in the editor; defaults to the value of `label`
@@ -543,13 +543,13 @@ The `fields` option maps editor UI widgets to field-value pairs in the saved fil
 
 `fields` accepts a list of collection objects, each with the following options:
 
-* `name` (required): unique identifier for the field, used as the key when referenced in other contexts (like the [relation widget](../widgets/#relation))
+* `name` (required): unique identifier for the field, used as the key when referenced in other contexts (like the [relation widget](/docs/widgets/relation/))
 * `label`: label for the field in the editor UI; defaults to the value of `name`
-* `widget`: defines editor UI and inputs and file field data types; details in [Widgets](../widgets)
-* `default`: specify a default value for a field; available for most widget types (see [Widgets](../widgets) for details on each widget type). Please note that the field default value only works for folder collection type.
+* `widget`: defines editor UI and inputs and file field data types; details in [Widgets](/docs/widgets/)
+* `default`: specify a default value for a field; available for most widget types (see [Widgets](/docs/widgets/) for details on each widget type). Please note that the field default value only works for folder collection type.
 * `required`: specify as `false` to make a field optional; defaults to `true`
 * `hint`: optionally add helper text directly below a widget. Useful for including instructions. Accepts markdown for bold, italic, strikethrough, and links.
-* `pattern`: add field validation by specifying a list with a regex pattern and an error message; more extensive validation can be achieved with [custom widgets](../custom-widgets/#advanced-field-validation)
+* `pattern`: add field validation by specifying a list with a regex pattern and an error message; more extensive validation can be achieved with [custom widgets](/docs/custom-widgets/#advanced-field-validation)
 * `comment`: optional comment to add before the field (only supported for `yaml`)
 
 In files with frontmatter, one field should be named `body`. This special field represents the section of the document (usually markdown) that comes after the frontmatter.

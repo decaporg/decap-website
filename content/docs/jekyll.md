@@ -190,7 +190,7 @@ Next, copy and paste the following into the collections array in `config.yml` be
     - { label: 'Body', name: 'body', widget: 'markdown' }
 ```
 
-Now that we have the `authors` collection configured, we can add an `author` field to the `blog` collection. We'll use the [relation widget](https://www.decapcms.org/docs/widgets/#relation) to define the relationship between blog posts and authors.
+Now that we have the `authors` collection configured, we can add an `author` field to the `blog` collection. We'll use the [relation widget](https://www.decapcms.org/docs/widgets/relation/) to define the relationship between blog posts and authors.
 
 ```yaml
 # updated fields in blog collection configuration
