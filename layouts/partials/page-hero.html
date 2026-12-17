@@ -1,12 +1,5 @@
 {{ $hasDate := not .Date.IsZero }}
-{{/* Like a newspaper: a regular page shows when it was last changed (its last
-  Git commit, see enableGitInfo), unless that's the day it was published. */}}
-{{ $updated := "" }}
-{{ if and .IsPage (not .Lastmod.IsZero) }}
-  {{ if or (not $hasDate) (gt (.Lastmod.Format "2006-01-02") (.Date.Format "2006-01-02")) }}
-    {{ $updated = .Lastmod }}
-  {{ end }}
-{{ end }}
+{{ $updated := partial "last-updated" . }}
 
 <section class="page-hero {{ if .Params.image }}page-hero--with-image{{ end }}">
   <div class="container">
@@ -31,7 +24,7 @@
             {{ if or $.Params.author $hasDate }}
               <span aria-hidden="true">/</span>
             {{ end }}
-            <span>Updated <time datetime="{{ .Format "2006-01-02" }}">{{ .Format "January 2, 2006" }}</time></span>
+            <span>Last updated <time datetime="{{ .Format "2006-01-02" }}">{{ .Format "January 2, 2006" }}</time></span>
           {{ end }}
         </p>
       {{ end }}

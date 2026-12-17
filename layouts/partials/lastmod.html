@@ -1,0 +1,9 @@
+{{/* Returns when a page last changed on the site: the commit date of its last
+  Git commit. Hugo's .Lastmod is the author date, which is when the change was
+  written; a branch rebased or merged later lands on main days after that.
+  Falls back to .Lastmod for files Git doesn't know yet. */}}
+{{ $lastmod := .Lastmod }}
+{{ with .GitInfo }}
+  {{ $lastmod = .CommitDate }}
+{{ end }}
+{{ return $lastmod }}

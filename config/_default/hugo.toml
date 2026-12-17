@@ -30,6 +30,16 @@ enableGitInfo = true
 [outputs]
   home = ['html', 'rss', 'llms', 'llmsfull']
 
+# Personas only group features for the filters on /features/ and the homepage
+# (see partials/features/persona-context.html). Keep them in the page tree for
+# site.GetPage, but don't render them as pages; /personas/* redirects to the
+# filtered features page in static/_redirects.
+[[cascade]]
+  [cascade.build]
+    render = 'never'
+  [cascade.target]
+    path = '{/personas,/personas/**}'
+
 [[cascade]]
   outputs = ['html', 'markdown']
   [cascade.target]
@@ -64,6 +74,4 @@ enableGitInfo = true
   enable_carbon = false
 
 [taxonomies]
-  tag = 'tags'
-  category = 'categories'
   persona = 'personas'

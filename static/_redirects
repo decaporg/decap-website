@@ -26,3 +26,10 @@ https://www.netlifycms.org/* https://decapcms.org/:splat 301!
 /docs/media-libraries                   /docs/configuration-options/#media-library 301
 /docs/configuration-options/backend     /docs/configuration-options/#backend 301
 /turbo/join-early-access/*              https://turbo.decapcms.org/signup?utm_source=decapcms.org&utm_medium=website&utm_content=join-early-access 301
+
+/personas                               /features/ 301
+/personas/:persona                      /features/?persona=:persona 301
+/features/editor                        /features/?persona=editor 301
+/features/developer                     /features/?persona=developer 301
+/tags/*                                 /blog/ 301
+/categories/*                           /blog/ 301

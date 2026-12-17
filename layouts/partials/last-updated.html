@@ -1,0 +1,16 @@
+{{/* Returns the "last updated" date to show for a page, or "".
+
+  The date is the commit date of the page's last Git commit (see the lastmod
+  partial). It's shown on
+  documents: regular pages, and sections with no pages of their own (the
+  decapcms.org privacy policy). Not on lists like the blog or features.
+  Like a newspaper, it's hidden when it's the day the page was published. */}}
+{{ $updated := "" }}
+{{ $lastmod := partial "lastmod" . }}
+{{ $isDocument := or .IsPage (and .IsSection (not .Pages)) }}
+{{ if and $isDocument (not $lastmod.IsZero) }}
+  {{ if or .Date.IsZero (gt ($lastmod.Format "2006-01-02") (.Date.Format "2006-01-02")) }}
+    {{ $updated = $lastmod }}
+  {{ end }}
+{{ end }}
+{{ return $updated }}

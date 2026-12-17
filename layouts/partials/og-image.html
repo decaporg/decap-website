@@ -16,7 +16,7 @@
     {{- else -}}
       {{- $filters = $filters | append (images.Text $title (dict "font" $bold "color" "#ffffff" "size" 120 "x" 144 "y" 330 "linespacing" 10)) -}}
     {{- end -}}
-    {{- $date := (.Lastmod | default .Date).Format "2 January 2006" -}}
+    {{- $date := (partial "lastmod" . | default .Date).Format "2 January 2006" -}}
     {{- $filters = $filters | append (images.Text (printf "Honest comparison, updated %s" $date) (dict "font" $regular "color" "#c9c3d6" "size" 48 "x" 144 "y" 860)) -}}
     {{- $img := (resources.Get "og/compare-base.png") | images.Filter $filters -}}
     {{- $img = $img.Process "jpg q85" -}}

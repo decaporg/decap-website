@@ -2,7 +2,7 @@
 {{ with .Description }}
 > {{ . }}
 {{ end }}
-Source: {{ .Permalink }}{{ with .Lastmod }}{{ if not .IsZero }} (updated {{ .Format "2006-01-02" }}){{ end }}{{ end }}
+Source: {{ .Permalink }}{{ with partial "lastmod" . }}{{ if not .IsZero }} (updated {{ .Format "2006-01-02" }}){{ end }}{{ end }}
 
 {{ partial "llm/markdown.html" . }}
 {{- if .Params.show_widgets }}
