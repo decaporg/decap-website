@@ -1,6 +1,6 @@
 ---
 title: Decap Turbo — Terms of Service
-description: "Last updated: 2026-12-07."
+description: "The terms for using Decap Turbo: accounts and organizations, billing, plans and fair use, acceptable use, service level, termination and liability."
 ---
 
 ## 1. Who you're contracting with

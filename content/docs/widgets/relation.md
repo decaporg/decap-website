@@ -1,5 +1,6 @@
 ---
 title: Relation
+description: "The relation widget lets editors pick entries from another collection with a searchable dropdown, and saves a value from the chosen entry."
 label: Relation
 group: Widgets
 weight: 130

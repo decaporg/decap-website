@@ -1,6 +1,7 @@
 ---
 label: String
 title: String
+description: "The string widget is a single-line text input that saves a string. For longer text, use the text widget."
 group: Widgets
 weight: 150
 ---

@@ -2,6 +2,7 @@
 group: Accounts
 weight: 20
 title: Azure
+description: "Use the azure backend to let editors log in with their Azure account and edit content stored in an Azure DevOps repository, and what it doesn't support."
 ---
 For repositories stored on [Azure](https://portal.azure.com), the `azure` backend allows CMS users to log in directly with their Azure account. Note that all users must have write access to your content repository for this to work.
 

@@ -1,6 +1,7 @@
 ---
 label: Number
 title: Number
+description: "The number widget is a number input that saves a string, integer or float, with minimum, maximum and step options."
 group: Widgets
 weight: 110
 ---

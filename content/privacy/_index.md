@@ -1,6 +1,6 @@
 ---
 title: Privacy Policy
-description: "Last updated: 2026-11-18."
+description: "How decapcms.org, the Decap CMS website and documentation, collects and uses personal data, which services receive it, how long we keep it, and your rights."
 aliases:
   - /privacy-policy/
 ---

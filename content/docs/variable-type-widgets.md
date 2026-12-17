@@ -1,5 +1,6 @@
 ---
 title: Variable Type Widgets
+description: "Variable types let a list widget hold items with different sets of fields, for flexible content such as page builders."
 label: "Variable Type Widgets"
 group: Fields
 weight: 30

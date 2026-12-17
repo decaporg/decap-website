@@ -1,5 +1,6 @@
 ---
 title: File
+description: "The file widget lets editors upload a file or choose one from the media library, and saves its path. Options and file size limits."
 label: File
 group: Widgets
 weight: 50

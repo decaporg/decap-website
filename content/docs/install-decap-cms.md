@@ -2,6 +2,7 @@
 group: Add
 weight: 2
 title: 1. Install Decap CMS
+description: "Step 1 of adding Decap CMS to your site: create the admin folder where your static site generator expects static files, and load the CMS from a CDN or npm."
 aliases:
   - /docs/install/
 ---

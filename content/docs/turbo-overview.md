@@ -1,5 +1,6 @@
 ---
 title: Decap Turbo overview
+description: "Decap Turbo is a hosted backend for Decap CMS: editors log in without a Git host account, and large collections load faster through a caching proxy."
 linkTitle: Overview
 group: Turbo
 weight: 10

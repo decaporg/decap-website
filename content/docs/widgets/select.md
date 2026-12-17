@@ -1,5 +1,6 @@
 ---
 title: Select
+description: "The select widget lets editors pick one or more values from a dropdown, with plain strings or label and value pairs as options."
 label: Select
 group: Widgets
 weight: 140

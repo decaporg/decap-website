@@ -1,5 +1,6 @@
 ---
 title: Cloudinary
+description: "Use Cloudinary as the media library in Decap CMS: connect your account, configure the integration, and insert transformed images in your content."
 group: Media
 weight: 10
 ---

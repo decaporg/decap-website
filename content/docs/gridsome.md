@@ -2,6 +2,7 @@
 group: Guides
 weight: 70
 title: Gridsome
+description: "Step-by-step guide to adding Decap CMS to a Gridsome site, deploying it on Netlify and logging in with Netlify Identity and Git Gateway."
 ---
 This guide will help you get started using Decap CMS and Gridsome.
 

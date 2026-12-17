@@ -2,6 +2,7 @@
 group: Intro
 weight: 2
 title: Start with a Template
+description: "The quickest way to get started: deploy a Decap CMS template for your static site generator to Netlify in a few clicks, then log in and edit."
 aliases:
   - /docs/site-generator-overview/
 ---

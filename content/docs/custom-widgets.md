@@ -2,6 +2,7 @@
 group: Fields
 weight: 20
 title: Creating Custom Widgets
+description: "Create custom widgets with registerWidget and add block or inline components to the Markdown editor with registerEditorComponent."
 aliases:
   - /custom-widgets/
 ---

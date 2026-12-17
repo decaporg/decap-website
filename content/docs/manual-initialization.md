@@ -1,5 +1,6 @@
 ---
 title: Manual Initialization
+description: "Initialize Decap CMS manually with init() to pass the configuration from your own code, instead of or on top of a config.yml file."
 weight: 70
 group: Customization
 ---

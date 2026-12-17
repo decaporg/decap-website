@@ -1,5 +1,6 @@
 ---
 title: Deploy status
+description: "Decap Turbo shows editors when a deploy that includes their change is live, or when it failed, on GitHub repositories with paid plans."
 group: Turbo
 weight: 45
 ---

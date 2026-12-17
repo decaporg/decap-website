@@ -1,5 +1,6 @@
 ---
 title: Troubleshooting & FAQ
+description: "Solutions to common Decap Turbo errors when loading the CMS, logging in and managing sites, how to report a bug, and frequently asked questions."
 group: Turbo
 weight: 70
 aliases:

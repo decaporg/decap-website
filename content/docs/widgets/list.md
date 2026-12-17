@@ -1,5 +1,6 @@
 ---
 title: List
+description: "The list widget creates repeatable items: comma-separated values, or a list of fields or nested widgets, with options for reordering, collapsing and limits."
 label: List
 group: Widgets
 weight: 80

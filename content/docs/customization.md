@@ -1,5 +1,6 @@
 ---
 title: Creating Custom Previews
+description: "Customize the Decap CMS preview pane with registerPreviewTemplate for per-collection React templates and registerPreviewStyle for your own CSS."
 weight: 50
 group: Customization
 ---

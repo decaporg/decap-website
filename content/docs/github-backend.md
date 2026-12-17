@@ -2,6 +2,7 @@
 group: Accounts
 weight: 30
 title: GitHub
+description: "Use the github backend to let editors log in with their GitHub account, with deploy preview statuses, Git LFS and the GraphQL API."
 aliases:
   - /docs/backends/github/
   - /reference/config/backends/github/

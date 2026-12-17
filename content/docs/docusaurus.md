@@ -1,5 +1,6 @@
 ---
 title: Docusaurus
+description: "Step-by-step guide to adding Decap CMS to a Docusaurus site, publishing it on Netlify and setting up GitHub as the authentication provider."
 group: Guides
 weight: 80
 ---

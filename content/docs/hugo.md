@@ -2,6 +2,7 @@
 group: Guides
 weight: 20
 title: Hugo
+description: "Step-by-step guide to adding Decap CMS to a Hugo site, deploying it on Netlify and logging in with Netlify Identity."
 ---
 ## Introduction
 

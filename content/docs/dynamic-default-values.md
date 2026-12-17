@@ -1,5 +1,6 @@
 ---
 title: Dynamic Default Values
+description: "Pre-fill fields of a new Decap CMS entry by passing URL parameters in a link to the new entry page, including nested and list fields."
 group: Fields
 weight: 30
 ---

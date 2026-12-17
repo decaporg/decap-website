@@ -1,5 +1,6 @@
 ---
 title: Registering to CMS Events
+description: "Run your own code when Decap CMS saves, publishes or unpublishes an entry, and change entry data before it is saved with the preSave event."
 weight: 80
 group: Customization
 ---

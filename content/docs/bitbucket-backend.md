@@ -2,6 +2,7 @@
 group: Accounts
 weight: 20
 title: Bitbucket
+description: "Use the bitbucket backend to let editors log in with their Bitbucket account, with authentication through Netlify or a client-side implicit grant."
 aliases:
   - /bitbucket-backend/
 ---

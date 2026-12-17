@@ -2,6 +2,7 @@
 group: Workflow
 weight: 20
 title: Editorial Workflows
+description: "Turn on the editorial workflow to draft, review and approve entries before publishing, backed by branches and pull or merge requests on your Git host."
 ---
 
 

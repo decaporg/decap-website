@@ -2,6 +2,7 @@
 group: Contributing
 weight: 30
 title: Writing Style Guide
+description: "Formatting and style rules for the Decap CMS documentation: placeholders, bold, italics, code style, punctuation and more."
 ---
 # Decap CMS Style Guide
 

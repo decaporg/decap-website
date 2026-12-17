@@ -2,6 +2,7 @@
 group: Add
 weight: 3
 title: 2. Choosing a Backend
+description: "Set up authentication for Decap CMS on Netlify: enable Identity and Git Gateway, add the Netlify Identity widget, and choose who can register."
 ---
 Now that you have your Decap CMS files in place and configured, all that's left is to enable authentication.
 

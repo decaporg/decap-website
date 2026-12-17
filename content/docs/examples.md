@@ -2,6 +2,7 @@
 group: Contributing
 weight: 110
 title: Examples
+description: "Open source sites, templates and demos built with Decap CMS, with links to their source code and write-ups. Add your own with a pull request."
 ---
 
 

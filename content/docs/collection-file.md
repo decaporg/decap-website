@@ -2,6 +2,7 @@
 group: Collections
 weight: 20
 title: File Collections
+description: "File collections in Decap CMS: edit a fixed set of files, such as settings or single pages, each with its own path and fields."
 ---
 
 Collections with type `files` display in the left sidebar of the Content page of the editor UI along with other types.

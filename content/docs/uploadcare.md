@@ -1,5 +1,6 @@
 ---
 title: Uploadcare
+description: "Use Uploadcare to upload and host media from Decap CMS, with global and per-field settings for the Uploadcare widget."
 group: Media
 weight: 30
 ---

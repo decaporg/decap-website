@@ -1,6 +1,6 @@
 ---
 title: Decap Turbo — Privacy Policy
-description: "Last updated: 2026-12-07."
+description: "How Decap Turbo handles personal data: when we are controller or processor, what we collect, our sub-processors, retention, security and your rights."
 ---
 
 ## 1. Who we are

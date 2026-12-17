@@ -1,5 +1,6 @@
 ---
 title: Richtext (Beta)
+description: "The richtext widget (beta) is the improved successor to the markdown widget: a rich text editor with a Markdown mode, options and remark plugins."
 label: Richtext (Beta)
 group: Widgets
 weight: 95

@@ -1,5 +1,6 @@
 ---
 title: Billing and plans
+description: "Decap Turbo plans and billing: compare Free, Starter, Pro and Agency, upgrade or cancel, manage invoices and payment details, and usage limits."
 group: Turbo
 weight: 60
 aliases:

@@ -1,5 +1,6 @@
 ---
 title: Contributor Guide
+description: "How to contribute to Decap CMS and its documentation: getting started on GitHub, docs style guidelines, filing issues and improving existing content."
 weight: 20
 group: Contributing
 ---

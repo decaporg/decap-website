@@ -2,6 +2,7 @@
 group: Guides
 weight: 30
 title: Jekyll
+description: "Step-by-step guide to adding Decap CMS to a Jekyll site, with collections for blog posts, authors and an about page."
 ---
 ## Introduction
 

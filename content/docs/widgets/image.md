@@ -1,5 +1,6 @@
 ---
 title: Image
+description: "The image widget lets editors upload an image or choose one from the media library, and saves its path. Options and image size limits."
 label: Image
 group: Widgets
 weight: 70

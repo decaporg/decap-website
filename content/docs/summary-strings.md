@@ -2,6 +2,7 @@
 group: Collections
 weight: 40
 title: Summary String Transformations
+description: "Format summary strings in Decap CMS with transformations such as upper, lower, date, default, ternary and truncate."
 ---
 
 You can apply transformations on fields in a summary string template using filter notation syntax.

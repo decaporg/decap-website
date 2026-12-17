@@ -1,5 +1,6 @@
 ---
 title: Widgets
+description: "Widgets define the data type and editing interface of each field in Decap CMS. See the options all widgets share and the full list of built-in widgets."
 group: Fields
 weight: 10
 show_widgets: true

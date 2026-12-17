@@ -2,6 +2,7 @@
 group: Add
 weight: 5
 title: 4. Access Your Content
+description: "Invite yourself and your editors with Netlify Identity, then log in to Decap CMS at your site's /admin/ page and start editing content."
 ---
 
 Your site CMS is now fully configured and ready for login!

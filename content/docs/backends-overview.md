@@ -3,6 +3,7 @@ group: Accounts
 weight: 1
 linkTitle: Overview
 title: Backends overview
+description: "What a Decap CMS backend is, which Git hosts are supported, how to configure one in config.yml, and how to write your own backend."
 ---
 
 A backend is JavaScript code that allows Decap CMS to communicate with a service that stores content - typically a Git host like GitHub or GitLab. It provides functions that Decap CMS can use to do things like read and update files using APIs provided by the service.

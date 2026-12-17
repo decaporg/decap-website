@@ -1,5 +1,6 @@
 ---
 title: Middleman
+description: "Step-by-step guide to adding Decap CMS to a Middleman blog, deploying it on Netlify and logging in with Netlify Identity."
 group: Guides
 weight: 60
 ---

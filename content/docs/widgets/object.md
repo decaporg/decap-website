@@ -1,5 +1,6 @@
 ---
 title: Object
+description: "The object widget groups several fields under one field, including nested objects, with options to collapse it and set a summary."
 label: Object
 group: Widgets
 weight: 120

@@ -1,5 +1,6 @@
 ---
 title: GitLab
+description: "Use the gitlab backend to let editors log in with their GitLab account, through Netlify or client-side PKCE, and enable the GraphQL API."
 group: Accounts
 weight: 40
 ---

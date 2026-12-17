@@ -2,6 +2,7 @@
 group: Collections
 weight: 30
 title: Nested Collections (beta)
+description: "Nested collections (beta) show a folder collection as a tree, so editors can browse and edit entries in nested directories from one collection."
 ---
 This feature is in beta, please use with discretion.
 

@@ -1,5 +1,6 @@
 ---
 title: Markdown (deprecated)
+description: "The markdown widget is a rich text and Markdown editor. It is deprecated in favor of the richtext widget. Options and remark plugins."
 label: Markdown (deprecated)
 group: Widgets
 weight: 100

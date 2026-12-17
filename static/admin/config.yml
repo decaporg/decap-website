@@ -24,6 +24,7 @@ docs_collection: &docs_collection
     visualEditing: true
   fields:
     - { label: Title, name: title, widget: string }
+    - { label: Description, name: description, widget: text, required: false, hint: 'One sentence for search results and link previews, about 110-160 characters' }
     - label: Section
       name: group
       widget: relation
@@ -136,6 +137,7 @@ collections:
     create: true
     fields:
       - { label: Name, name: title }
+      - { label: Description, name: description, widget: text, required: false, hint: 'One sentence for search results and link previews, about 110-160 characters' }
       - { label: Label, name: label }
       - { label: Body, name: body, widget: markdown }
   

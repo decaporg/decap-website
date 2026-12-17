@@ -1,6 +1,7 @@
 ---
 label: Hidden
 title: Hidden
+description: "The hidden widget stores a value that editors don't see, usually with a default for new entries in folder collections."
 group: Widgets
 weight: 60
 ---

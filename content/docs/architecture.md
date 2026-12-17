@@ -1,5 +1,6 @@
 ---
 title: Architecture
+description: "How Decap CMS works inside: a React and Redux app built on collections, entries and widgets, with its state shape, selectors and editorial workflow."
 position: 90
 group: Contributing
 weight: 200

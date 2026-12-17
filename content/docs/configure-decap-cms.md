@@ -2,6 +2,7 @@
 group: Add
 weight: 4
 title: 3. Configure Decap CMS
+description: "Step 3 of adding Decap CMS to your site: configure the backend, media and public folders, and collections in admin/config.yml, with a complete example."
 ---
 
 Configuration is different for every site, so we'll break it down into parts. Add all the code snippets in this section to your `admin/config.yml` file.

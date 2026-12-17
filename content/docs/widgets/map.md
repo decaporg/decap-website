@@ -1,5 +1,6 @@
 ---
 title: Map
+description: "The map widget lets editors draw a point, line or polygon on an interactive map and saves it as a GeoJSON string."
 label: Map
 group: Widgets
 weight: 90

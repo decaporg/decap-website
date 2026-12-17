@@ -1,6 +1,7 @@
 ---
 label: Color
 title: Color
+description: "The color widget is a color picker that saves a color string, with optional manual input and alpha editing."
 group: Widgets
 weight: 40
 ---

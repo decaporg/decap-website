@@ -1,5 +1,6 @@
 ---
 title: Boolean
+description: "The boolean widget is a toggle switch that saves true or false. Options, example configuration and output."
 label: Boolean
 group: Widgets
 weight: 20

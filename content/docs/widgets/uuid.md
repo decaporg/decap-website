@@ -1,6 +1,7 @@
 ---
 label: UUID
 title: UUID
+description: "The uuid widget generates a unique, stable ID when an entry is created and keeps it on later edits, read-only by default."
 group: Widgets
 weight: 170
 ---

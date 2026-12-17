@@ -1,6 +1,7 @@
 ---
 linkTitle: Overview
 title: Decap CMS overview
+description: "Decap CMS is an open source, Git-based content management system that gives editors a friendly interface for any static site generator."
 group: Intro
 weight: 1
 aliases:

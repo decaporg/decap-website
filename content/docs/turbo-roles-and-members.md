@@ -1,5 +1,6 @@
 ---
 title: Organizations, sites, and roles
+description: "Manage access in Decap Turbo: organization and site roles, invitations, site variables, site locking, transfers, usage data and the activity log."
 group: Turbo
 weight: 50
 aliases:

@@ -2,6 +2,7 @@
 group: Media
 weight: 20
 title: Netlify Large Media
+description: "How Decap CMS works with Netlify Large Media, the deprecated Git LFS service, including image transformations, and the alternatives for new sites."
 ---
 **Note:** Netlify Large Media is deprecated as of September 1, 2023. Please refer to the deprecation notice in [Netlify's Support Forums](https://docs.netlify.com/large-media/overview/) (see deprecation notice).
 

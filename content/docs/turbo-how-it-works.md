@@ -1,5 +1,6 @@
 ---
 title: How it works
+description: "How Decap Turbo works: organizations and sites, logins without a Git host account, the caching proxy for large collections, and server-side permissions."
 group: Turbo
 weight: 40
 aliases:

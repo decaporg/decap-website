@@ -1,5 +1,6 @@
 ---
 title: Connecting a site
+description: "Switch a Decap CMS site to the turbo-github or turbo-gitlab backend: installation, configuration, logging in, deploy previews and media uploads."
 group: Turbo
 weight: 30
 ---

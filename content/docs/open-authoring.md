@@ -2,6 +2,7 @@
 group: Workflow
 weight: 20
 title: Open Authoring
+description: "Open authoring lets people without access to your GitHub or Forgejo repository contribute through Decap CMS, which forks the repository for them."
 ---
 
 When using the [GitHub backend](/docs/github-backend/) or the [Forgejo backend](/docs/gitea-backend/#forgejo-backend), you can use Decap CMS to accept contributions from users without giving them access to your repository. When they make changes in the CMS, the CMS forks your repository for them behind the scenes, and all the changes are made to the fork. When the contributor is ready to submit their changes, they can set their draft as ready for review in the CMS. This triggers a pull request to your repository, which you can merge on GitHub or Forgejo.

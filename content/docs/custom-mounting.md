@@ -2,6 +2,7 @@
 group: Customization
 weight: 90
 title: Custom Mount Element
+description: "Mount Decap CMS inside your own page element by giving it the id nc-root, to wrap the CMS with a custom header, footer or sidebar."
 ---
 Decap CMS always creates its own DOM element for mounting the application, which means it always takes over the entire page, and is generally inflexible if you're trying to do something creative, like injecting it into a shared context.
 

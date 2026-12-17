@@ -2,6 +2,7 @@
 group: Guides
 weight: 50
 title: Nuxt
+description: "Step-by-step guide to adding Decap CMS to a Nuxt site, deploying it on Netlify and listing content with Nuxt Content."
 ---
 This guide will walk you through how to integrate Decap CMS with Nuxt.
 

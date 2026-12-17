@@ -1,5 +1,6 @@
 ---
 title: Test
+description: "Use the test-repo backend to try Decap CMS without connecting to a Git repository. Changes are lost when you reload the page."
 group: Accounts
 weight: 50
 ---

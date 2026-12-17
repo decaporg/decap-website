@@ -2,6 +2,7 @@
 group: Accounts
 weight: 70
 title: "Decap Proxy: Work With a Local Repository"
+description: "Run npx decap-server and set local_backend to edit content in a local Git repository with Decap CMS, without pushing to a remote repository."
 slug: decap-proxy
 aliases:
   - /docs/working-with-a-local-git-repository

@@ -1,5 +1,6 @@
 ---
 title: Gatsby
+description: "Step-by-step guide to adding Decap CMS to a Gatsby blog, deploying it on Netlify and logging in with Netlify Identity and Git Gateway."
 group: Guides
 weight: 10
 ---

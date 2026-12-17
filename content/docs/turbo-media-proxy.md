@@ -1,5 +1,6 @@
 ---
 title: Media library
+description: "Let editors upload media to your own S3-compatible bucket through Decap Turbo, with setup for AWS S3, Bunny Storage, Cloudflare R2 and Neon."
 group: Turbo
 weight: 55
 ---

@@ -2,6 +2,7 @@
 group: Guides
 weight: 90
 title: VitePress
+description: "Step-by-step guide to adding Decap CMS to a VitePress site and deploying it on Netlify, or setting it up with vite-plugin-decap-cms."
 ---
 This guide will walk you through how to integrate Decap CMS with [VitePress](https://vitepress.dev).
 If you are using [VuePress](https://v2.vuepress.vuejs.org) you can also [the VuePress template](https://vuedn.netlify.app/). 

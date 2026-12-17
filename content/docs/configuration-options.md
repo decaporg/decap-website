@@ -2,6 +2,7 @@
 group: Configuration
 weight: 10
 title: Configuration Options
+description: "Reference for every option in the Decap CMS config.yml: backend, publish mode, media and public folders, collections, fields, slugs and more."
 aliases:
   - /configuration-options/
 ---

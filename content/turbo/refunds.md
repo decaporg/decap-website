@@ -1,6 +1,6 @@
 ---
 title: Decap Turbo — Refund Policy
-description: "Last updated: 2026-12-07."
+description: "When Decap Turbo payments can be refunded, how to request a refund, and what happens when you downgrade, change add-ons or cancel."
 ---
 
 ## 1. Free plans

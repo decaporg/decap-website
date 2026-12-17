@@ -1,5 +1,6 @@
 ---
 title: Editor Tooling
+description: "Lint Markdown with the remark ecosystem to match how Decap CMS formats files, and register custom formatters for other file formats."
 weight: 60
 group: Customization
 aliases:

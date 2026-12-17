@@ -1,6 +1,6 @@
 ---
 title: Decap Turbo — Data Processing Agreement
-description: "Last updated: 2026-11-05."
+description: "The Data Processing Agreement for personal data Decap Turbo processes on your behalf under Article 28 GDPR: sub-processors, security, deletion and audits."
 ---
 
 This Data Processing Agreement ("DPA") applies where we process personal data **on your behalf** — as your processor, under Article 28 of the GDPR. It forms part of the [Terms of Service](/turbo/terms/) between you and PM, poslovni mediji d.o.o., and it takes effect when you accept those terms.

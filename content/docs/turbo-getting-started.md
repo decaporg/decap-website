@@ -1,5 +1,6 @@
 ---
 title: Getting started
+description: "Get started with Decap Turbo: sign up, create an organization, connect GitHub or GitLab, and create your first site."
 group: Turbo
 weight: 20
 aliases:

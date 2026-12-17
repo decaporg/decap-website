@@ -2,6 +2,7 @@
 group: Guides
 weight: 40
 title: NextJS
+description: "Step-by-step guide to adding Decap CMS to a Next.js site with Markdown content, deploying it on Netlify and logging in with Netlify Identity."
 ---
 This guide will help you get started using Decap CMS with NextJS.
 

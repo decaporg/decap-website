@@ -2,6 +2,7 @@
 group: Workflow
 weight: 30
 title: Notes
+description: "Notes let editors leave comments on an entry without changing its content, stored as issue comments on GitHub or GitLab, also through Decap Turbo."
 ---
 
 <span class="version-tag">3.15</span> GitHub · <span class="version-tag">3.16.3</span> GitLab · <span class="version-tag">3.17</span> Decap Turbo

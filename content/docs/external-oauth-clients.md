@@ -1,5 +1,6 @@
 ---
 title: External OAuth Clients
+description: "Community-maintained OAuth servers for running your own Decap CMS authentication for GitHub, GitHub Enterprise and GitLab, instead of Netlify."
 group: Accounts
 weight: 60
 ---

@@ -1,5 +1,6 @@
 ---
 title: Code
+description: "The code widget is a CodeMirror code editor with optional language selection that saves the code as a string or an object."
 label: Code
 group: Widgets
 weight: 30

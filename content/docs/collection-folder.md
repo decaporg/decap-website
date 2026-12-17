@@ -2,6 +2,7 @@
 group: Collections
 weight: 10
 title: Folder Collections
+description: "Folder collections in Decap CMS: entries with the same fields stored in one folder, such as blog posts, with filters, custom paths and media folders."
 aliases:
   - /docs/collections/
   - /docs/collection-types/

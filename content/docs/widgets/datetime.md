@@ -1,5 +1,6 @@
 ---
 title: Datetime
+description: "The datetime widget is a date and time picker that saves a formatted datetime string, with options for date and time formats, UTC and defaults."
 label: DateTime
 group: Widgets
 weight: 50

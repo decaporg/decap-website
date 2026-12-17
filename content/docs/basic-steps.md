@@ -1,5 +1,6 @@
 ---
 title: Basic Steps
+description: "The four steps to add Decap CMS to an existing static site: install it, choose a backend, configure config.yml, and log in to edit your content."
 group: Add
 weight: 1
 aliases:

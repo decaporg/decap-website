@@ -1,5 +1,6 @@
 ---
 title: Deploy status setup
+description: "Report deploys to Decap Turbo from hosts that don't report them to GitHub, such as Netlify production deploys, with a deploy webhook or GitHub Actions."
 group: Turbo
 weight: 48
 ---

@@ -1,5 +1,6 @@
 ---
 title: Git Gateway
+description: "Git Gateway lets editors use Decap CMS without write access to your GitHub or GitLab repository, with Netlify Identity or your own Git Gateway server."
 weight: 10
 group: Accounts
 ---

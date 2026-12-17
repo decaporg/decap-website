@@ -2,6 +2,7 @@
 group: Workflow
 weight: 10
 title: Deploy Preview Links
+description: "Deploy preview links let editors view unpublished changes on your host's deploy previews from the editorial workflow, with configurable preview paths."
 aliases:
   - /deploy-preview-links/
 ---

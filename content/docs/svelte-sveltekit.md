@@ -1,5 +1,6 @@
 ---
 title: Svelte/SvelteKit
+description: "Step-by-step guide to adding Decap CMS to a SvelteKit site with mdsvex, and setting up GitHub or Netlify as the authentication provider."
 group: Guides
 weight: 100
 ---

@@ -1,6 +1,7 @@
 ---
 label: Text
 title: Text
+description: "The text widget is a multi-line textarea that saves a string. For shorter text, use the string widget."
 group: Widgets
 weight: 160
 ---
